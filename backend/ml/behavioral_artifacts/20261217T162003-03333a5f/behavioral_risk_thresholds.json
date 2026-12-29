@@ -1,0 +1,9 @@
+{
+  "center": 0.40709613880630635,
+  "scale": 0.04844679615207393,
+  "high": 80.39352598934768,
+  "medium": 57.5712217277402,
+  "high_fpr": 0.02,
+  "medium_fpr": 0.1,
+  "selection": "Validation recall within false-positive budgets"
+}

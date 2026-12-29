@@ -1,0 +1,16 @@
+{
+  "name": "verityid-zk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "test": "node --test tests/crypto.mjs",
+    "verify": "node scripts/check-artifacts.mjs"
+  },
+  "dependencies": {
+    "circom2": "0.2.23",
+    "circomlib": "2.0.5",
+    "circomlibjs": "0.1.7",
+    "snarkjs": "0.8.1"
+  }
+}

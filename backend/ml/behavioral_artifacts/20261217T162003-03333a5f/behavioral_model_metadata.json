@@ -1,0 +1,9 @@
+{
+  "model_version": "20261217T162003-03333a5f",
+  "dataset_version": "4fb4674563b84b54b7a35b7beeca7204",
+  "trained_at": "2026-12-17T16:20:11.390096+00:00",
+  "reload_verified": true,
+  "training_rows": 3236,
+  "feature_count": 12,
+  "dataset_sha256": "861e565f162d564965780ad28ec605a283e1422bcc776b4bb3b2ff4a8b2b4da4"
+}

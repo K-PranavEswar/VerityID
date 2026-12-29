@@ -1,0 +1,55 @@
+{
+  "generated_at": "2026-12-18T12:04:27.322954+00:00",
+  "missing_values": 0,
+  "invalid_records": 0,
+  "duplicate_records": 0,
+  "checks": {
+    "identity_key_alignment": true,
+    "identity_chronological_splits": true,
+    "identity_train_only_transform": true,
+    "behavioral_key_alignment": true,
+    "behavioral_chronological_splits": true,
+    "behavioral_train_only_transform": true,
+    "identity_feature_allowlist": true,
+    "behavioral_feature_allowlist": true,
+    "rings_disjoint": true,
+    "normal_only_training": true,
+    "mixed_evaluation": true,
+    "sizes_and_labels": true,
+    "graph_endpoints": true,
+    "typed_indices": true,
+    "graph_observation_times": true,
+    "graph_matches_observations": true,
+    "identity_train_export": true,
+    "identity_validation_export": true,
+    "identity_test_export": true,
+    "behavioral_train_export": true,
+    "behavioral_validation_export": true,
+    "behavioral_test_export": true
+  },
+  "components": 109,
+  "largest_component": 94,
+  "splits": {
+    "behavioral": {
+      "test": 54,
+      "train": 251,
+      "validation": 55
+    },
+    "identity": {
+      "test": 27,
+      "train": 125,
+      "validation": 28
+    }
+  },
+  "class_distribution": {
+    "accounts": 180,
+    "genuine": 162,
+    "fraudulent": 18,
+    "nodes": 1030,
+    "edges": 930,
+    "sessions": 360,
+    "normal": 324,
+    "suspicious": 36
+  },
+  "passed": true
+}

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f2">
+  <title>Nexus Social</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script defer src="/static/app.js"></script>
+  <script defer src="/static/behavior.js"></script>
+</head>
+<body>
+  <div id="auth" class="auth-shell" hidden>
+    <aside class="brand-panel">
+      <a class="wordmark light" href="/" aria-label="Nexus Social home"><span class="brand-mark">N</span> nexus<span class="wordmark-dot">.</span></a>
+      <div class="brand-content">
+        <p class="eyebrow">A MORE TRUSTED SOCIAL SPACE</p>
+        <h1>Make connections.<br>Keep your identity<br><em>yours.</em></h1>
+        <p class="brand-desc">A social network with an identity verification layer powered by VerityID.</p>
+        <div class="orbit-art" aria-hidden="true">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+          <div class="orbit-core">N</div><span class="orbit-node n1"></span><span class="orbit-node n2"></span><span class="orbit-node n3"></span>
+        </div>
+      </div>
+      <div class="brand-footer"><span>NEXUS SOCIAL</span><span>VERITYID INTEGRATION DEMO</span></div>
+    </aside>
+    <main class="auth-main">
+      <div class="auth-inner">
+        <a class="wordmark mobile-brand" href="/"><span class="brand-mark">N</span> nexus<span class="wordmark-dot">.</span></a>
+        <div class="mode-pill" id="auth-mode">Loading</div>
+        <h2 id="auth-title">Welcome back.</h2>
+        <p class="muted" id="auth-subtitle">Sign in to continue to your verified social space.</p>
+        <div id="auth-feedback" class="notice" role="status" hidden></div>
+        <form id="auth-form">
+          <div id="register-fields" hidden>
+            <label for="display-name">Display name</label><input id="display-name" autocomplete="name" maxlength="50" placeholder="Your name">
+            <label for="username">Username</label><input id="username" autocomplete="username" maxlength="24" placeholder="e.g. pranav">
+            <label for="email">Email address</label><input id="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com">
+          </div>
+          <div id="login-fields">
+            <label for="login">Username or email</label><input id="login" autocomplete="username" maxlength="254" placeholder="Your username or email">
+          </div>
+          <div id="login-privacy" class="small muted" hidden><label><input id="login-consent" type="checkbox"> Allow VerityID to analyze sign-in typing timing and mouse movement. Password input is excluded.</label></div>
+          <label for="password">Nexus password</label>
+          <div class="password-wrap"><input id="password" type="password" autocomplete="current-password" maxlength="128" placeholder="Enter your password" required><button id="toggle-password" type="button" class="text-button">Show</button></div>
+          <div id="password-hint" class="small muted" hidden>At least 12 characters.</div>
+          <div id="scenario-wrap" class="scenario" hidden>
+            <div class="scenario-head"><strong>Demo verification</strong><span class="pill tiny">SIMULATION</span></div>
+            <label for="scenario">Test VerityID decision</label>
+            <select id="scenario"><option value="allowed">Allowed — identity valid</option><option value="not_allowed">Not allowed — block account</option><option value="unavailable">Unavailable — deny access</option></select>
+            <p class="small muted">This simulates an API decision, not a real ZKP proof.</p>
+          </div>
+          <button type="submit" id="auth-submit" class="primary wide">Sign in <span>→</span></button>
+        </form>
+        <p class="auth-switch" id="auth-switch">New to Nexus? <button class="text-button" id="switch-auth" type="button">Create an account</button></p>
+        <div class="auth-footer"><span class="status-dot"></span> Identity decisions handled by the verification layer.</div>
+      </div>
+    </main>
+  </div>
+  <div id="app" class="app-shell" hidden>
+    <header class="mobile-top"><a class="wordmark" href="/"><span class="brand-mark">N</span> nexus<span>.</span></a><button id="mobile-signout" class="secondary">Sign out</button></header>
+    <aside class="sidebar">
+      <a class="wordmark" href="/"><span class="brand-mark">N</span> nexus<span class="wordmark-dot">.</span></a>
+      <div class="nav">
+        <button class="nav-link active" data-view="feed"><span class="nav-icon">⌂</span> Home</button>
+        <button class="nav-link" data-view="profile"><span class="nav-icon">◎</span> Profile</button>
+        <button class="nav-link" data-view="security"><span class="nav-icon">◇</span> Verification</button>
+      </div>
+      <div class="side-end">
+        <div class="side-profile"><span id="side-avatar" class="avatar"></span><div><strong id="side-name"></strong><small id="side-username"></small></div></div>
+        <button id="signout" class="secondary wide">Sign out <span>↗</span></button>
+        <span id="side-mode" class="small muted"></span>
+      </div>
+    </aside>
+    <main class="main-column">
+      <div class="mobile-nav nav"><button class="nav-link active" data-view="feed">Home</button><button class="nav-link" data-view="profile">Profile</button><button class="nav-link" data-view="security">Verification</button></div>
+      <div id="app-feedback" class="notice" role="status" hidden></div>
+      <section class="card security-card" id="account-alerts" hidden><h2>Account notifications</h2><div id="notifications"></div><button id="secure-signin" class="primary" hidden>Verify ownership with VerityID</button></section>
+      <section id="feed-view">
+        <header class="page-head"><div><p class="eyebrow">YOUR NETWORK</p><h1>Home</h1><span id="verified-badge" hidden>✓ Verified by VerityID</span></div><button class="secondary" id="refresh-feed">Refresh ↻</button></header>
+        <div class="composer card">
+          <div class="composer-top"><div id="composer-avatar" class="avatar"></div><textarea id="post-body" placeholder="What's on your mind?" rows="3" maxlength="500"></textarea></div>
+          <div class="composer-bottom"><span id="post-count" class="muted small">0 / 500</span><button id="create-post" class="primary" disabled>Post <span>↗</span></button></div>
+        </div>
+        <div class="section-head"><h2>Latest posts</h2><span class="small muted">Community feed</span></div>
+        <div id="feed" class="feed"></div>
+      </section>
+      <section id="profile-view" hidden>
+        <header class="page-head"><div><p class="eyebrow">YOUR ACCOUNT</p><h1>Profile</h1></div></header>
+        <div class="card profile-card"><div class="profile-cover"></div><div class="profile-card-body"><div id="profile-avatar" class="avatar big"></div><h2 id="profile-name"></h2><p id="profile-handle" class="muted"></p><span class="valid-chip">Identity valid</span><p id="profile-date" class="muted small"></p></div></div>
+        <div class="section-head"><h2>Your posts</h2></div><div id="profile-feed" class="feed"></div>
+      </section>
+      <section id="security-view" hidden>
+        <header class="page-head"><div><p class="eyebrow">VERITYID</p><h1>Verification</h1></div></header>
+        <div class="card security-card"><div class="large-check">✓</div><h2>Identity is valid</h2><p class="muted" id="security-caption"></p><p class="small muted" id="security-time"></p></div>
+        <section class="card security-card"><label><input id="behavior-consent" type="checkbox"> Allow VerityID to learn my normal activity and check this Nexus session.</label><p class="small muted">VerityID uses typing times, pointer activity, device, network and sign-in patterns. Behavioral samples exclude text and passwords. Uncheck to withdraw consent. Submitted posts and comments are checked separately for scams.</p></section><div class="section-head"><h2>Verification history</h2></div><div id="checks" class="card check-list"></div>
+      </section>
+    </main>
+    <aside class="right-column">
+      <div class="right-heading">ACCOUNT STATUS</div>
+      <div class="card trust-card"><span class="trust-icon">✓</span><h3>Identity valid</h3><p id="trust-caption" class="muted small"></p><button data-view="security" class="text-button trust-link">View verification history →</button></div>
+      <div class="right-heading">SYSTEM CONNECTION</div>
+      <div class="card integration-card">
+        <div class="integration-row"><span class="brand-mark small-mark">N</span><div><strong>Nexus Social</strong><small>Application</small></div></div>
+        <div class="integration-line"></div>
+        <div class="integration-row"><span class="verity-mark">V</span><div><strong>VerityID</strong><small id="integration-label">Verification service</small></div></div>
+        <div id="connection-mode" class="mode-notice"></div>
+      </div>
+      <div class="right-footer small muted">Nexus Social · Local demonstration</div>
+    </aside>
+  </div>
+  <div id="loading" class="loading" role="status"><span class="brand-mark">N</span> Loading Nexus…</div>
+  <noscript>Enable JavaScript to use Nexus Social.</noscript>
+</body>
+</html>

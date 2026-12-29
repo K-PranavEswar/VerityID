@@ -1,0 +1,4502 @@
+[
+  {
+    "user_id": "U0004687",
+    "session_id": "S00017934",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 326.44933333333336,
+        "key_press_duration": 97.57566666666666,
+        "key_press_interval": 243.27833333333334,
+        "typing_rhythm_variation": 70.363,
+        "mouse_speed": 169.17066666666668,
+        "mouse_distance": 4100.369333333333,
+        "click_frequency": 0.2891,
+        "session_duration": 84.45899999999999
+      },
+      "m2": {
+        "typing_speed": 6187.062420666671,
+        "key_press_duration": 46.79282066666658,
+        "key_press_interval": 696.7708686666663,
+        "typing_rhythm_variation": 693.3847380000004,
+        "mouse_speed": 3484.1663846666675,
+        "mouse_distance": 18223813.429140665,
+        "click_frequency": 0.01314314,
+        "session_duration": 5121.011365999997
+      },
+      "cosine": -1.34819027638026,
+      "sine": 2.166873485509498
+    },
+    "sample": {
+      "typing_speed": 171.362,
+      "key_press_duration": 117.777,
+      "key_press_interval": 245.16,
+      "typing_rhythm_variation": 81.383,
+      "mouse_speed": 243.086,
+      "mouse_distance": 3262.585,
+      "click_frequency": 0.0662,
+      "session_duration": 158.978
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.583333333333334
+    }
+  },
+  {
+    "user_id": "U0000771",
+    "session_id": "S00015509",
+    "profile": {
+      "count": 6,
+      "mean": {
+        "typing_speed": 173.68683333333334,
+        "key_press_duration": 85.198,
+        "key_press_interval": 302.7216666666667,
+        "typing_rhythm_variation": 60.52516666666667,
+        "mouse_speed": 159.51333333333332,
+        "mouse_distance": 4914.0875,
+        "click_frequency": 0.15918333333333332,
+        "session_duration": 91.34700000000001
+      },
+      "m2": {
+        "typing_speed": 2426.8465048333346,
+        "key_press_duration": 809.0906740000003,
+        "key_press_interval": 16348.817573333328,
+        "typing_rhythm_variation": 637.9231628333332,
+        "mouse_speed": 1752.347869333334,
+        "mouse_distance": 41202734.833207496,
+        "click_frequency": 0.024003548333333333,
+        "session_duration": 8083.065355999999
+      },
+      "cosine": -3.2075475784213694,
+      "sine": 3.220031520347508
+    },
+    "sample": {
+      "typing_speed": 139.411,
+      "key_press_duration": 80.196,
+      "key_press_interval": 272.309,
+      "typing_rhythm_variation": 62.282,
+      "mouse_speed": 194.788,
+      "mouse_distance": 13981.959,
+      "click_frequency": 0.1867,
+      "session_duration": 198.423
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.6
+    }
+  },
+  {
+    "user_id": "U0008781",
+    "session_id": "S00014210",
+    "profile": {
+      "count": 6,
+      "mean": {
+        "typing_speed": 177.16733333333335,
+        "key_press_duration": 59.372499999999995,
+        "key_press_interval": 186.70066666666668,
+        "typing_rhythm_variation": 48.206833333333336,
+        "mouse_speed": 204.25966666666665,
+        "mouse_distance": 5136.238333333334,
+        "click_frequency": 0.18033333333333335,
+        "session_duration": 82.83800000000001
+      },
+      "m2": {
+        "typing_speed": 2335.6286233333344,
+        "key_press_duration": 575.3574794999997,
+        "key_press_interval": 3474.8917273333336,
+        "typing_rhythm_variation": 69.16856683333336,
+        "mouse_speed": 4687.019221333329,
+        "mouse_distance": 102199739.79681934,
+        "click_frequency": 0.021001993333333337,
+        "session_duration": 14208.781980000002
+      },
+      "cosine": -3.808129240268953,
+      "sine": 0.13488096129938054
+    },
+    "sample": {
+      "typing_speed": 134.438,
+      "key_press_duration": 73.368,
+      "key_press_interval": 178.35,
+      "typing_rhythm_variation": 51.894,
+      "mouse_speed": 220.237,
+      "mouse_distance": 2312.245,
+      "click_frequency": 0.3005,
+      "session_duration": 38.036
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.666666666666666
+    }
+  },
+  {
+    "user_id": "U0008781",
+    "session_id": "S00007620",
+    "profile": {
+      "count": 6,
+      "mean": {
+        "typing_speed": 177.16733333333335,
+        "key_press_duration": 59.372499999999995,
+        "key_press_interval": 186.70066666666668,
+        "typing_rhythm_variation": 48.206833333333336,
+        "mouse_speed": 204.25966666666665,
+        "mouse_distance": 5136.238333333334,
+        "click_frequency": 0.18033333333333335,
+        "session_duration": 82.83800000000001
+      },
+      "m2": {
+        "typing_speed": 2335.6286233333344,
+        "key_press_duration": 575.3574794999997,
+        "key_press_interval": 3474.8917273333336,
+        "typing_rhythm_variation": 69.16856683333336,
+        "mouse_speed": 4687.019221333329,
+        "mouse_distance": 102199739.79681934,
+        "click_frequency": 0.021001993333333337,
+        "session_duration": 14208.781980000002
+      },
+      "cosine": -3.808129240268953,
+      "sine": 0.13488096129938054
+    },
+    "sample": {
+      "typing_speed": 138.896,
+      "key_press_duration": 41.544,
+      "key_press_interval": 172.092,
+      "typing_rhythm_variation": 56.269,
+      "mouse_speed": 266.513,
+      "mouse_distance": 849.643,
+      "click_frequency": 0.3221,
+      "session_duration": 38.729
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.666666666666666
+    }
+  },
+  {
+    "user_id": "U0004744",
+    "session_id": "S00019343",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 324.253,
+        "key_press_duration": 64.816,
+        "key_press_interval": 323.5063333333333,
+        "typing_rhythm_variation": 48.961999999999996,
+        "mouse_speed": 300.68233333333336,
+        "mouse_distance": 5696.635666666667,
+        "click_frequency": 0.14953333333333332,
+        "session_duration": 101.64866666666668
+      },
+      "m2": {
+        "typing_speed": 1519.4265259999997,
+        "key_press_duration": 99.57897600000007,
+        "key_press_interval": 699.6542606666676,
+        "typing_rhythm_variation": 18.288341999999993,
+        "mouse_speed": 17192.63456866667,
+        "mouse_distance": 8290915.120002667,
+        "click_frequency": 0.03086120666666666,
+        "session_duration": 7654.148744666668
+      },
+      "cosine": -1.232484017748483,
+      "sine": 1.9180611705309816
+    },
+    "sample": {
+      "typing_speed": 200.618,
+      "key_press_duration": 64.562,
+      "key_press_interval": 231.031,
+      "typing_rhythm_variation": 56.531,
+      "mouse_speed": 226.936,
+      "mouse_distance": 2579.905,
+      "click_frequency": 0.3461,
+      "session_duration": 37.369
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.7
+    }
+  },
+  {
+    "user_id": "U0004765",
+    "session_id": "S00006410",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 213.0115,
+        "key_press_duration": 100.38975,
+        "key_press_interval": 180.89700000000002,
+        "typing_rhythm_variation": 57.185249999999996,
+        "mouse_speed": 163.4175,
+        "mouse_distance": 2480.6637499999997,
+        "click_frequency": 0.249825,
+        "session_duration": 43.05025
+      },
+      "m2": {
+        "typing_speed": 13751.774442999995,
+        "key_press_duration": 837.2194887500003,
+        "key_press_interval": 4607.457409999999,
+        "typing_rhythm_variation": 813.3906627499998,
+        "mouse_speed": 1828.2138329999996,
+        "mouse_distance": 11643751.29909875,
+        "click_frequency": 0.045759547499999983,
+        "session_duration": 1820.4466947500005
+      },
+      "cosine": -3.700146506801365,
+      "sine": -1.471681699109136
+    },
+    "sample": {
+      "typing_speed": 258.096,
+      "key_press_duration": 93.679,
+      "key_press_interval": 234.383,
+      "typing_rhythm_variation": 38.387,
+      "mouse_speed": 236.113,
+      "mouse_distance": 15336.826,
+      "click_frequency": 0.2919,
+      "session_duration": 119.838
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.716666666666667
+    }
+  },
+  {
+    "user_id": "U0001335",
+    "session_id": "S00002436",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 110.24433333333333,
+        "key_press_duration": 71.97733333333333,
+        "key_press_interval": 178.25133333333332,
+        "typing_rhythm_variation": 34.714,
+        "mouse_speed": 376.16433333333333,
+        "mouse_distance": 2418.9170000000004,
+        "click_frequency": 0.2593,
+        "session_duration": 40.482
+      },
+      "m2": {
+        "typing_speed": 1095.6472286666665,
+        "key_press_duration": 674.6164446666664,
+        "key_press_interval": 787.3104006666664,
+        "typing_rhythm_variation": 33.71040599999998,
+        "mouse_speed": 4500.777260666666,
+        "mouse_distance": 8743759.258952,
+        "click_frequency": 0.037663440000000006,
+        "session_duration": 120.33180600000007
+      },
+      "cosine": -1.2130068344176674,
+      "sine": 0.05996661559691946
+    },
+    "sample": {
+      "typing_speed": 119.701,
+      "key_press_duration": 81.055,
+      "key_press_interval": 156.787,
+      "typing_rhythm_variation": 27.912,
+      "mouse_speed": 287.143,
+      "mouse_distance": 5524.19,
+      "click_frequency": 0.1146,
+      "session_duration": 52.057
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.733333333333333
+    }
+  },
+  {
+    "user_id": "U0005728",
+    "session_id": "S00014579",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 156.03266666666664,
+        "key_press_duration": 86.40866666666668,
+        "key_press_interval": 216.20033333333333,
+        "typing_rhythm_variation": 26.017666666666667,
+        "mouse_speed": 210.51666666666665,
+        "mouse_distance": 5485.718333333332,
+        "click_frequency": 0.14170000000000002,
+        "session_duration": 73.14333333333333
+      },
+      "m2": {
+        "typing_speed": 470.47888266666547,
+        "key_press_duration": 339.2282086666671,
+        "key_press_interval": 51.077184666666504,
+        "typing_rhythm_variation": 2.389608666666665,
+        "mouse_speed": 6203.189060666665,
+        "mouse_distance": 84719989.14060867,
+        "click_frequency": 0.008434980000000002,
+        "session_duration": 1824.087178666667
+      },
+      "cosine": -2.709385723412384,
+      "sine": -0.186286731845787
+    },
+    "sample": {
+      "typing_speed": 333.1,
+      "key_press_duration": 86.141,
+      "key_press_interval": 294.09,
+      "typing_rhythm_variation": 48.909,
+      "mouse_speed": 192.17,
+      "mouse_distance": 3018.446,
+      "click_frequency": 0.0883,
+      "session_duration": 35.076
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 11.75
+    }
+  },
+  {
+    "user_id": "U0008670",
+    "session_id": "S00005813",
+    "profile": {
+      "count": 23,
+      "mean": {
+        "typing_speed": 188.68582608695652,
+        "key_press_duration": 82.0734347826087,
+        "key_press_interval": 191.3323913043478,
+        "typing_rhythm_variation": 76.44630434782609,
+        "mouse_speed": 185.2756956521739,
+        "mouse_distance": 3587.7174347826076,
+        "click_frequency": 0.19077391304347824,
+        "session_duration": 62.93978260869565
+      },
+      "m2": {
+        "typing_speed": 31154.75474730434,
+        "key_press_duration": 2416.389141652174,
+        "key_press_interval": 25540.663989478253,
+        "typing_rhythm_variation": 4105.832992869564,
+        "mouse_speed": 26377.106544869555,
+        "mouse_distance": 103957349.34582967,
+        "click_frequency": 0.2485388243478261,
+        "session_duration": 23273.70293591304
+      },
+      "cosine": -12.0899476570418,
+      "sine": 8.470342671859148
+    },
+    "sample": {
+      "typing_speed": 147.316,
+      "key_press_duration": 84.7,
+      "key_press_interval": 217.158,
+      "typing_rhythm_variation": 89.205,
+      "mouse_speed": 173.15,
+      "mouse_distance": 722.582,
+      "click_frequency": 0.1654,
+      "session_duration": 60.716
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.816666666666666
+    }
+  },
+  {
+    "user_id": "U0009765",
+    "session_id": "S00012236",
+    "profile": {
+      "count": 14,
+      "mean": {
+        "typing_speed": 185.3872857142857,
+        "key_press_duration": 119.08557142857144,
+        "key_press_interval": 472.2355,
+        "typing_rhythm_variation": 54.40685714285715,
+        "mouse_speed": 314.9025714285714,
+        "mouse_distance": 6260.340285714286,
+        "click_frequency": 0.2311642857142857,
+        "session_duration": 71.51264285714286
+      },
+      "m2": {
+        "typing_speed": 29722.64276885713,
+        "key_press_duration": 5708.569247428572,
+        "key_press_interval": 73581.34755350003,
+        "typing_rhythm_variation": 1312.2437037142859,
+        "mouse_speed": 17919.323819428573,
+        "mouse_distance": 307098990.7625628,
+        "click_frequency": 0.19368041214285714,
+        "session_duration": 8231.218679214287
+      },
+      "cosine": -1.3483253775692623,
+      "sine": -10.85184579165009
+    },
+    "sample": {
+      "typing_speed": 136.744,
+      "key_press_duration": 134.144,
+      "key_press_interval": 505.514,
+      "typing_rhythm_variation": 56.424,
+      "mouse_speed": 283.644,
+      "mouse_distance": 6608.379,
+      "click_frequency": 0.0537,
+      "session_duration": 95.63
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 2,
+      "hour": 11.816666666666666
+    }
+  },
+  {
+    "user_id": "U0007618",
+    "session_id": "S00008004",
+    "profile": {
+      "count": 9,
+      "mean": {
+        "typing_speed": 191.5006666666667,
+        "key_press_duration": 81.96722222222222,
+        "key_press_interval": 543.5843333333333,
+        "typing_rhythm_variation": 63.4271111111111,
+        "mouse_speed": 301.1174444444445,
+        "mouse_distance": 7609.3313333333335,
+        "click_frequency": 0.26337777777777777,
+        "session_duration": 78.3668888888889
+      },
+      "m2": {
+        "typing_speed": 12011.977975999998,
+        "key_press_duration": 930.2978375555559,
+        "key_press_interval": 100145.92423199998,
+        "typing_rhythm_variation": 1630.2821648888887,
+        "mouse_speed": 39486.59829622222,
+        "mouse_distance": 205130755.37085,
+        "click_frequency": 0.13541815555555556,
+        "session_duration": 9456.769642888888
+      },
+      "cosine": -5.061743781316081,
+      "sine": 0.6176273931480254
+    },
+    "sample": {
+      "typing_speed": 234.598,
+      "key_press_duration": 77.282,
+      "key_press_interval": 498.663,
+      "typing_rhythm_variation": 53.005,
+      "mouse_speed": 271.783,
+      "mouse_distance": 3963.283,
+      "click_frequency": 0.1219,
+      "session_duration": 100.363
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.833333333333334
+    }
+  },
+  {
+    "user_id": "U0001250",
+    "session_id": "S00018164",
+    "profile": {
+      "count": 7,
+      "mean": {
+        "typing_speed": 149.80071428571426,
+        "key_press_duration": 118.85557142857142,
+        "key_press_interval": 331.38114285714283,
+        "typing_rhythm_variation": 60.007714285714286,
+        "mouse_speed": 312.8777142857143,
+        "mouse_distance": 5907.885714285715,
+        "click_frequency": 0.14694285714285713,
+        "session_duration": 61.25071428571428
+      },
+      "m2": {
+        "typing_speed": 6420.970885428573,
+        "key_press_duration": 2039.1138637142858,
+        "key_press_interval": 42165.77399485715,
+        "typing_rhythm_variation": 566.6878654285715,
+        "mouse_speed": 13245.02501542856,
+        "mouse_distance": 37890125.110867426,
+        "click_frequency": 0.05385531714285713,
+        "session_duration": 5273.818601428571
+      },
+      "cosine": -5.373070409371984,
+      "sine": 2.003257875644144
+    },
+    "sample": {
+      "typing_speed": 112.65,
+      "key_press_duration": 104.196,
+      "key_press_interval": 366.898,
+      "typing_rhythm_variation": 74.508,
+      "mouse_speed": 294.292,
+      "mouse_distance": 4946.002,
+      "click_frequency": 0.0304,
+      "session_duration": 50.56
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.833333333333334
+    }
+  },
+  {
+    "user_id": "U0000082",
+    "session_id": "S00013130",
+    "profile": {
+      "count": 7,
+      "mean": {
+        "typing_speed": 145.241,
+        "key_press_duration": 99.99457142857143,
+        "key_press_interval": 213.25085714285714,
+        "typing_rhythm_variation": 67.706,
+        "mouse_speed": 256.218,
+        "mouse_distance": 8146.207571428572,
+        "click_frequency": 0.2630571428571429,
+        "session_duration": 92.84571428571428
+      },
+      "m2": {
+        "typing_speed": 3194.131326000002,
+        "key_press_duration": 431.6434237142857,
+        "key_press_interval": 2025.815026857143,
+        "typing_rhythm_variation": 1353.0823739999998,
+        "mouse_speed": 15701.081487999996,
+        "mouse_distance": 124132450.61284772,
+        "click_frequency": 0.06938485714285714,
+        "session_duration": 6112.337729428571
+      },
+      "cosine": -4.084432412723475,
+      "sine": 0.7101481077776309
+    },
+    "sample": {
+      "typing_speed": 79.232,
+      "key_press_duration": 132.346,
+      "key_press_interval": 225.764,
+      "typing_rhythm_variation": 49.668,
+      "mouse_speed": 249.394,
+      "mouse_distance": 8893.252,
+      "click_frequency": 0.3451,
+      "session_duration": 71.432
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.85
+    }
+  },
+  {
+    "user_id": "U0000823",
+    "session_id": "S00003948",
+    "profile": {
+      "count": 9,
+      "mean": {
+        "typing_speed": 207.55855555555559,
+        "key_press_duration": 98.04633333333335,
+        "key_press_interval": 287.8647777777778,
+        "typing_rhythm_variation": 48.30433333333333,
+        "mouse_speed": 234.73822222222222,
+        "mouse_distance": 7418.505999999999,
+        "click_frequency": 0.26306666666666667,
+        "session_duration": 102.38266666666668
+      },
+      "m2": {
+        "typing_speed": 18318.513380222223,
+        "key_press_duration": 4440.846570000001,
+        "key_press_interval": 22246.390089555538,
+        "typing_rhythm_variation": 227.69123599999998,
+        "mouse_speed": 6875.609469555554,
+        "mouse_distance": 258688947.63894403,
+        "click_frequency": 0.1261463,
+        "session_duration": 19786.391959999997
+      },
+      "cosine": -2.9770639380796413,
+      "sine": 4.359077524640269
+    },
+    "sample": {
+      "typing_speed": 186.044,
+      "key_press_duration": 102.015,
+      "key_press_interval": 250.215,
+      "typing_rhythm_variation": 52.38,
+      "mouse_speed": 234.745,
+      "mouse_distance": 4739.097,
+      "click_frequency": 0.2115,
+      "session_duration": 113.704
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.866666666666667
+    }
+  },
+  {
+    "user_id": "U0002563",
+    "session_id": "S00015870",
+    "profile": {
+      "count": 8,
+      "mean": {
+        "typing_speed": 135.47675,
+        "key_press_duration": 96.51675,
+        "key_press_interval": 352.652,
+        "typing_rhythm_variation": 55.894125,
+        "mouse_speed": 140.092375,
+        "mouse_distance": 2733.0495,
+        "click_frequency": 0.2225375,
+        "session_duration": 54.053375
+      },
+      "m2": {
+        "typing_speed": 4260.0906815,
+        "key_press_duration": 247.47358149999988,
+        "key_press_interval": 37170.42700399999,
+        "typing_rhythm_variation": 1075.5673968750002,
+        "mouse_speed": 2540.774683875,
+        "mouse_distance": 9318174.190122,
+        "click_frequency": 0.15958761875,
+        "session_duration": 631.7770998749999
+      },
+      "cosine": -5.931828124276506,
+      "sine": 0.7941903843818959
+    },
+    "sample": {
+      "typing_speed": 131.777,
+      "key_press_duration": 101.39,
+      "key_press_interval": 304.932,
+      "typing_rhythm_variation": 57.018,
+      "mouse_speed": 123.361,
+      "mouse_distance": 996.202,
+      "click_frequency": 0.172,
+      "session_duration": 56.308
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.9
+    }
+  },
+  {
+    "user_id": "U0005824",
+    "session_id": "S00009290",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 226.3315,
+        "key_press_duration": 93.6525,
+        "key_press_interval": 209.435,
+        "typing_rhythm_variation": 62.64125,
+        "mouse_speed": 206.1385,
+        "mouse_distance": 6335.212,
+        "click_frequency": 0.27047499999999997,
+        "session_duration": 155.59975
+      },
+      "m2": {
+        "typing_speed": 13265.120825000002,
+        "key_press_duration": 656.5123389999999,
+        "key_press_interval": 2075.0360939999996,
+        "typing_rhythm_variation": 491.5979447499999,
+        "mouse_speed": 10304.159506999998,
+        "mouse_distance": 92958724.89768602,
+        "click_frequency": 0.04327034750000001,
+        "session_duration": 60132.12593475
+      },
+      "cosine": -2.406722870495143,
+      "sine": -0.48048074478021796
+    },
+    "sample": {
+      "typing_speed": 247.751,
+      "key_press_duration": 93.15,
+      "key_press_interval": 240.203,
+      "typing_rhythm_variation": 53.428,
+      "mouse_speed": 204.369,
+      "mouse_distance": 3084.765,
+      "click_frequency": 0.2323,
+      "session_duration": 37.201
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.95
+    }
+  },
+  {
+    "user_id": "U0009365",
+    "session_id": "S00002691",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 206.34333333333333,
+        "key_press_duration": 109.00933333333334,
+        "key_press_interval": 253.806,
+        "typing_rhythm_variation": 43.27966666666667,
+        "mouse_speed": 284.03700000000003,
+        "mouse_distance": 3548.296333333333,
+        "click_frequency": 0.3580333333333333,
+        "session_duration": 31.271333333333335
+      },
+      "m2": {
+        "typing_speed": 371.9700686666663,
+        "key_press_duration": 3816.549642666667,
+        "key_press_interval": 6501.618374000001,
+        "typing_rhythm_variation": 101.25431666666668,
+        "mouse_speed": 910.8664640000028,
+        "mouse_distance": 5576629.164188665,
+        "click_frequency": 8.780666666666704e-05,
+        "session_duration": 412.51760466666667
+      },
+      "cosine": -2.081518481705282,
+      "sine": -0.6521477895232728
+    },
+    "sample": {
+      "typing_speed": 205.027,
+      "key_press_duration": 165.347,
+      "key_press_interval": 223.87,
+      "typing_rhythm_variation": 35.539,
+      "mouse_speed": 291.931,
+      "mouse_distance": 3433.063,
+      "click_frequency": 0.1954,
+      "session_duration": 50.855
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 11.966666666666667
+    }
+  },
+  {
+    "user_id": "U0001289",
+    "session_id": "S00017035",
+    "profile": {
+      "count": 10,
+      "mean": {
+        "typing_speed": 165.8206,
+        "key_press_duration": 87.89150000000001,
+        "key_press_interval": 246.77139999999997,
+        "typing_rhythm_variation": 48.2234,
+        "mouse_speed": 241.74190000000002,
+        "mouse_distance": 5275.5685,
+        "click_frequency": 0.26366,
+        "session_duration": 84.08189999999999
+      },
+      "m2": {
+        "typing_speed": 16802.21805640001,
+        "key_press_duration": 3151.4097064999987,
+        "key_press_interval": 13875.6881944,
+        "typing_rhythm_variation": 1564.6692703999997,
+        "mouse_speed": 10731.4065509,
+        "mouse_distance": 154355071.24708852,
+        "click_frequency": 0.076272264,
+        "session_duration": 30805.8641769
+      },
+      "cosine": -5.988614037253362,
+      "sine": -1.8093695057887131
+    },
+    "sample": {
+      "typing_speed": 228.238,
+      "key_press_duration": 79.494,
+      "key_press_interval": 221.457,
+      "typing_rhythm_variation": 45.186,
+      "mouse_speed": 246.205,
+      "mouse_distance": 4126.385,
+      "click_frequency": 0.3741,
+      "session_duration": 43.456
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 2,
+      "hour": 12.0
+    }
+  },
+  {
+    "user_id": "U0008834",
+    "session_id": "S00018406",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 110.361,
+        "key_press_duration": 109.8304,
+        "key_press_interval": 438.0388,
+        "typing_rhythm_variation": 58.8044,
+        "mouse_speed": 245.3312,
+        "mouse_distance": 4745.5689999999995,
+        "click_frequency": 0.18173999999999998,
+        "session_duration": 76.28139999999999
+      },
+      "m2": {
+        "typing_speed": 1979.674996,
+        "key_press_duration": 1870.5682892000007,
+        "key_press_interval": 28130.814382800007,
+        "typing_rhythm_variation": 340.73768920000026,
+        "mouse_speed": 2278.747122800003,
+        "mouse_distance": 37300453.198809996,
+        "click_frequency": 0.016687892000000003,
+        "session_duration": 3003.2047412
+      },
+      "cosine": -3.18168216361712,
+      "sine": 1.8753132883477912
+    },
+    "sample": {
+      "typing_speed": 111.401,
+      "key_press_duration": 73.638,
+      "key_press_interval": 525.806,
+      "typing_rhythm_variation": 53.972,
+      "mouse_speed": 174.74,
+      "mouse_distance": 998.42,
+      "click_frequency": 0.2761,
+      "session_duration": 32.611
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 12.016666666666667
+    }
+  },
+  {
+    "user_id": "U0004341",
+    "session_id": "S00010139",
+    "profile": {
+      "count": 9,
+      "mean": {
+        "typing_speed": 223.9217777777778,
+        "key_press_duration": 88.43588888888888,
+        "key_press_interval": 188.77155555555555,
+        "typing_rhythm_variation": 54.592999999999996,
+        "mouse_speed": 220.48000000000002,
+        "mouse_distance": 3585.770666666667,
+        "click_frequency": 0.20521111111111107,
+        "session_duration": 68.49288888888888
+      },
+      "m2": {
+        "typing_speed": 22702.92643955555,
+        "key_press_duration": 2224.934106888888,
+        "key_press_interval": 10749.745568222223,
+        "typing_rhythm_variation": 532.2975379999999,
+        "mouse_speed": 5738.7730539999975,
+        "mouse_distance": 67127210.11347999,
+        "click_frequency": 0.08361114888888888,
+        "session_duration": 6168.65243288889
+      },
+      "cosine": -7.5234726427622665,
+      "sine": -3.863573912785899
+    },
+    "sample": {
+      "typing_speed": 281.546,
+      "key_press_duration": 93.805,
+      "key_press_interval": 176.95,
+      "typing_rhythm_variation": 52.808,
+      "mouse_speed": 180.924,
+      "mouse_distance": 4057.382,
+      "click_frequency": 0.3127,
+      "session_duration": 54.14
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 12.05
+    }
+  },
+  {
+    "user_id": "U0008414",
+    "session_id": "S00017413",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 189.91019999999997,
+        "key_press_duration": 95.81620000000001,
+        "key_press_interval": 262.4332,
+        "typing_rhythm_variation": 72.3356,
+        "mouse_speed": 253.29640000000003,
+        "mouse_distance": 4867.928199999999,
+        "click_frequency": 0.2619,
+        "session_duration": 51.693
+      },
+      "m2": {
+        "typing_speed": 4690.921230800002,
+        "key_press_duration": 901.9225847999993,
+        "key_press_interval": 4503.8539348,
+        "typing_rhythm_variation": 607.4509551999998,
+        "mouse_speed": 2420.1879472000023,
+        "mouse_distance": 19418876.235350795,
+        "click_frequency": 0.11249773999999998,
+        "session_duration": 373.1161060000001
+      },
+      "cosine": -1.805311266561905,
+      "sine": 2.213105988669882
+    },
+    "sample": {
+      "typing_speed": 172.833,
+      "key_press_duration": 70.971,
+      "key_press_interval": 232.513,
+      "typing_rhythm_variation": 64.149,
+      "mouse_speed": 212.12,
+      "mouse_distance": 4819.932,
+      "click_frequency": 0.1382,
+      "session_duration": 86.848
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 12.066666666666666
+    }
+  },
+  {
+    "user_id": "U0002554",
+    "session_id": "S00006503",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 157.8422,
+        "key_press_duration": 54.4664,
+        "key_press_interval": 262.9862,
+        "typing_rhythm_variation": 64.0178,
+        "mouse_speed": 395.2032,
+        "mouse_distance": 8965.881399999998,
+        "click_frequency": 0.17412,
+        "session_duration": 63.706199999999995
+      },
+      "m2": {
+        "typing_speed": 6227.9348228,
+        "key_press_duration": 349.8238232,
+        "key_press_interval": 2956.9721148000026,
+        "typing_rhythm_variation": 263.05212479999994,
+        "mouse_speed": 39683.60986479998,
+        "mouse_distance": 216199097.59786117,
+        "click_frequency": 0.032340428,
+        "session_duration": 2141.6336088000003
+      },
+      "cosine": -1.4343105263447142,
+      "sine": -0.423540294957391
+    },
+    "sample": {
+      "typing_speed": 200.304,
+      "key_press_duration": 46.76,
+      "key_press_interval": 212.76,
+      "typing_rhythm_variation": 80.393,
+      "mouse_speed": 529.289,
+      "mouse_distance": 1994.492,
+      "click_frequency": 0.1194,
+      "session_duration": 68.031
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 12.15
+    }
+  },
+  {
+    "user_id": "U0005291",
+    "session_id": "S00019860",
+    "profile": {
+      "count": 12,
+      "mean": {
+        "typing_speed": 190.92849999999999,
+        "key_press_duration": 123.18741666666668,
+        "key_press_interval": 335.5455,
+        "typing_rhythm_variation": 63.024499999999996,
+        "mouse_speed": 223.64133333333334,
+        "mouse_distance": 6781.292833333333,
+        "click_frequency": 0.20981666666666665,
+        "session_duration": 87.01908333333334
+      },
+      "m2": {
+        "typing_speed": 13257.934115,
+        "key_press_duration": 4998.080724916666,
+        "key_press_interval": 28525.622233000013,
+        "typing_rhythm_variation": 1097.768241,
+        "mouse_speed": 14426.736666666668,
+        "mouse_distance": 263180498.8911057,
+        "click_frequency": 0.13531221666666665,
+        "session_duration": 18493.223740916666
+      },
+      "cosine": -9.46712317579554,
+      "sine": 4.264727360629749
+    },
+    "sample": {
+      "typing_speed": 220.424,
+      "key_press_duration": 165.908,
+      "key_press_interval": 366.757,
+      "typing_rhythm_variation": 68.681,
+      "mouse_speed": 226.073,
+      "mouse_distance": 3363.343,
+      "click_frequency": 0.1682,
+      "session_duration": 29.671
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 12.183333333333334
+    }
+  },
+  {
+    "user_id": "U0006581",
+    "session_id": "S00007326",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 186.20733333333334,
+        "key_press_duration": 145.5943333333333,
+        "key_press_interval": 177.431,
+        "typing_rhythm_variation": 76.62166666666666,
+        "mouse_speed": 422.665,
+        "mouse_distance": 4314.514999999999,
+        "click_frequency": 0.22376666666666667,
+        "session_duration": 48.81033333333333
+      },
+      "m2": {
+        "typing_speed": 313.98481266666647,
+        "key_press_duration": 1399.3553846666664,
+        "key_press_interval": 1083.8172260000003,
+        "typing_rhythm_variation": 871.518872666667,
+        "mouse_speed": 3164.951345999996,
+        "mouse_distance": 1952890.4991679983,
+        "click_frequency": 0.011736806666666669,
+        "session_duration": 1007.4131806666664
+      },
+      "cosine": -1.3515476539145177,
+      "sine": -2.5634878439114983
+    },
+    "sample": {
+      "typing_speed": 161.531,
+      "key_press_duration": 141.692,
+      "key_press_interval": 244.509,
+      "typing_rhythm_variation": 65.928,
+      "mouse_speed": 362.394,
+      "mouse_distance": 12803.731,
+      "click_frequency": 0.0427,
+      "session_duration": 102.689
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 12.183333333333334
+    }
+  },
+  {
+    "user_id": "U0002865",
+    "session_id": "S00013238",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 153.595,
+        "key_press_duration": 67.82866666666666,
+        "key_press_interval": 472.67066666666665,
+        "typing_rhythm_variation": 57.919333333333334,
+        "mouse_speed": 307.21933333333334,
+        "mouse_distance": 6777.944333333334,
+        "click_frequency": 0.23316666666666666,
+        "session_duration": 71.19633333333333
+      },
+      "m2": {
+        "typing_speed": 6917.849450000001,
+        "key_press_duration": 141.18727466666653,
+        "key_press_interval": 23361.89470066666,
+        "typing_rhythm_variation": 337.7092506666666,
+        "mouse_speed": 8075.845832666669,
+        "mouse_distance": 19430248.75295267,
+        "click_frequency": 0.02346900666666667,
+        "session_duration": 512.8191886666666
+      },
+      "cosine": -0.20061284605896507,
+      "sine": -2.8287912437565668
+    },
+    "sample": {
+      "typing_speed": 188.539,
+      "key_press_duration": 103.759,
+      "key_press_interval": 270.295,
+      "typing_rhythm_variation": 56.233,
+      "mouse_speed": 231.046,
+      "mouse_distance": 5961.732,
+      "click_frequency": 0.1084,
+      "session_duration": 54.81
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 12.183333333333334
+    }
+  },
+  {
+    "user_id": "U0005677",
+    "session_id": "S00001532",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 150.13666666666666,
+        "key_press_duration": 99.19966666666666,
+        "key_press_interval": 181.636,
+        "typing_rhythm_variation": 67.405,
+        "mouse_speed": 542.3043333333334,
+        "mouse_distance": 13909.828333333335,
+        "click_frequency": 0.2189666666666667,
+        "session_duration": 94.25466666666667
+      },
+      "m2": {
+        "typing_speed": 94.35582466666692,
+        "key_press_duration": 416.7576046666661,
+        "key_press_interval": 570.6829759999999,
+        "typing_rhythm_variation": 13.093177999999945,
+        "mouse_speed": 53264.77306666667,
+        "mouse_distance": 203817770.68442863,
+        "click_frequency": 0.027219446666666675,
+        "session_duration": 498.5313526666665
+      },
+      "cosine": 0.7297930568633022,
+      "sine": 2.437548635370171
+    },
+    "sample": {
+      "typing_speed": 157.452,
+      "key_press_duration": 72.059,
+      "key_press_interval": 278.178,
+      "typing_rhythm_variation": 108.736,
+      "mouse_speed": 544.211,
+      "mouse_distance": 20194.14,
+      "click_frequency": 0.2648,
+      "session_duration": 67.57
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 12.333333333333334
+    }
+  },
+  {
+    "user_id": "U0008781",
+    "session_id": "S00016099",
+    "profile": {
+      "count": 6,
+      "mean": {
+        "typing_speed": 177.16733333333335,
+        "key_press_duration": 59.372499999999995,
+        "key_press_interval": 186.70066666666668,
+        "typing_rhythm_variation": 48.206833333333336,
+        "mouse_speed": 204.25966666666665,
+        "mouse_distance": 5136.238333333334,
+        "click_frequency": 0.18033333333333335,
+        "session_duration": 82.83800000000001
+      },
+      "m2": {
+        "typing_speed": 2335.6286233333344,
+        "key_press_duration": 575.3574794999997,
+        "key_press_interval": 3474.8917273333336,
+        "typing_rhythm_variation": 69.16856683333336,
+        "mouse_speed": 4687.019221333329,
+        "mouse_distance": 102199739.79681934,
+        "click_frequency": 0.021001993333333337,
+        "session_duration": 14208.781980000002
+      },
+      "cosine": -3.808129240268953,
+      "sine": 0.13488096129938054
+    },
+    "sample": {
+      "typing_speed": 127.809,
+      "key_press_duration": 77.913,
+      "key_press_interval": 213.216,
+      "typing_rhythm_variation": 48.14,
+      "mouse_speed": 215.868,
+      "mouse_distance": 1214.153,
+      "click_frequency": 0.3845,
+      "session_duration": 20.795
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 12.333333333333334
+    }
+  },
+  {
+    "user_id": "U0006378",
+    "session_id": "S00003965",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 127.04925,
+        "key_press_duration": 65.5975,
+        "key_press_interval": 237.9485,
+        "typing_rhythm_variation": 54.09475,
+        "mouse_speed": 359.63925,
+        "mouse_distance": 10095.13625,
+        "click_frequency": 0.15095,
+        "session_duration": 89.78375
+      },
+      "m2": {
+        "typing_speed": 233.39526274999997,
+        "key_press_duration": 740.4057690000005,
+        "key_press_interval": 7936.953429000001,
+        "typing_rhythm_variation": 105.07446275000011,
+        "mouse_speed": 4643.761102750001,
+        "mouse_distance": 48081480.733814746,
+        "click_frequency": 0.005756489999999999,
+        "session_duration": 7932.2488867500015
+      },
+      "cosine": -1.9243495483595805,
+      "sine": 0.4176102481056768
+    },
+    "sample": {
+      "typing_speed": 103.903,
+      "key_press_duration": 98.143,
+      "key_press_interval": 203.847,
+      "typing_rhythm_variation": 37.74,
+      "mouse_speed": 357.877,
+      "mouse_distance": 5570.282,
+      "click_frequency": 0.3378,
+      "session_duration": 54.456
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 12.433333333333334
+    }
+  },
+  {
+    "user_id": "U0004341",
+    "session_id": "S00013104",
+    "profile": {
+      "count": 9,
+      "mean": {
+        "typing_speed": 223.9217777777778,
+        "key_press_duration": 88.43588888888888,
+        "key_press_interval": 188.77155555555555,
+        "typing_rhythm_variation": 54.592999999999996,
+        "mouse_speed": 220.48000000000002,
+        "mouse_distance": 3585.770666666667,
+        "click_frequency": 0.20521111111111107,
+        "session_duration": 68.49288888888888
+      },
+      "m2": {
+        "typing_speed": 22702.92643955555,
+        "key_press_duration": 2224.934106888888,
+        "key_press_interval": 10749.745568222223,
+        "typing_rhythm_variation": 532.2975379999999,
+        "mouse_speed": 5738.7730539999975,
+        "mouse_distance": 67127210.11347999,
+        "click_frequency": 0.08361114888888888,
+        "session_duration": 6168.65243288889
+      },
+      "cosine": -7.5234726427622665,
+      "sine": -3.863573912785899
+    },
+    "sample": {
+      "typing_speed": 191.761,
+      "key_press_duration": 70.771,
+      "key_press_interval": 128.076,
+      "typing_rhythm_variation": 67.59,
+      "mouse_speed": 200.229,
+      "mouse_distance": 2357.128,
+      "click_frequency": 0.3477,
+      "session_duration": 67.742
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 12.433333333333334
+    }
+  },
+  {
+    "user_id": "U0007573",
+    "session_id": "S00010388",
+    "profile": {
+      "count": 15,
+      "mean": {
+        "typing_speed": 81.43333333333335,
+        "key_press_duration": 61.93693333333333,
+        "key_press_interval": 327.1108666666666,
+        "typing_rhythm_variation": 64.68406666666667,
+        "mouse_speed": 278.26473333333337,
+        "mouse_distance": 5312.075599999999,
+        "click_frequency": 0.20552666666666666,
+        "session_duration": 70.90459999999999
+      },
+      "m2": {
+        "typing_speed": 6217.255517333333,
+        "key_press_duration": 586.320586933333,
+        "key_press_interval": 47777.87170573332,
+        "typing_rhythm_variation": 1801.5985169333333,
+        "mouse_speed": 29379.02217493333,
+        "mouse_distance": 205235850.10253355,
+        "click_frequency": 0.1767009493333333,
+        "session_duration": 28208.050735599998
+      },
+      "cosine": -12.42778796179837,
+      "sine": 5.403006192809023
+    },
+    "sample": {
+      "typing_speed": 74.985,
+      "key_press_duration": 75.34,
+      "key_press_interval": 317.417,
+      "typing_rhythm_variation": 56.995,
+      "mouse_speed": 315.953,
+      "mouse_distance": 11543.526,
+      "click_frequency": 0.3824,
+      "session_duration": 104.278
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 12.466666666666667
+    }
+  },
+  {
+    "user_id": "U0007659",
+    "session_id": "S00010201",
+    "profile": {
+      "count": 9,
+      "mean": {
+        "typing_speed": 132.1812222222222,
+        "key_press_duration": 91.61844444444445,
+        "key_press_interval": 526.936,
+        "typing_rhythm_variation": 59.343666666666664,
+        "mouse_speed": 176.89166666666668,
+        "mouse_distance": 6473.254444444445,
+        "click_frequency": 0.26016666666666666,
+        "session_duration": 99.50233333333333
+      },
+      "m2": {
+        "typing_speed": 6047.741717555551,
+        "key_press_duration": 1464.3604182222216,
+        "key_press_interval": 98342.48138999997,
+        "typing_rhythm_variation": 434.8963200000001,
+        "mouse_speed": 11762.808446000001,
+        "mouse_distance": 173487021.33245024,
+        "click_frequency": 0.11311699999999997,
+        "session_duration": 11576.005935999996
+      },
+      "cosine": -4.867490115579274,
+      "sine": 2.1284520988170916
+    },
+    "sample": {
+      "typing_speed": 100.704,
+      "key_press_duration": 78.692,
+      "key_press_interval": 535.437,
+      "typing_rhythm_variation": 53.426,
+      "mouse_speed": 315.526,
+      "mouse_distance": 1466.506,
+      "click_frequency": 0.3083,
+      "session_duration": 52.856
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 1,
+      "failed_attempts": 1,
+      "hour": 12.483333333333333
+    }
+  },
+  {
+    "user_id": "U0006524",
+    "session_id": "S00002838",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 183.1665,
+        "key_press_duration": 185.126,
+        "key_press_interval": 291.52125,
+        "typing_rhythm_variation": 61.74575,
+        "mouse_speed": 239.9435,
+        "mouse_distance": 12507.420250000001,
+        "click_frequency": 0.22674999999999998,
+        "session_duration": 143.29775
+      },
+      "m2": {
+        "typing_speed": 5599.7250810000005,
+        "key_press_duration": 9217.345029999999,
+        "key_press_interval": 6339.05950675,
+        "typing_rhythm_variation": 83.71844075000007,
+        "mouse_speed": 45.29702100000006,
+        "mouse_distance": 325102127.12252074,
+        "click_frequency": 0.06706409,
+        "session_duration": 18881.98942075
+      },
+      "cosine": 1.1041944640499943,
+      "sine": -3.370610318217374
+    },
+    "sample": {
+      "typing_speed": 195.202,
+      "key_press_duration": 192.661,
+      "key_press_interval": 256.211,
+      "typing_rhythm_variation": 58.019,
+      "mouse_speed": 252.491,
+      "mouse_distance": 6631.743,
+      "click_frequency": 0.3965,
+      "session_duration": 75.804
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 12.5
+    }
+  },
+  {
+    "user_id": "U0004572",
+    "session_id": "S00000091",
+    "profile": {
+      "count": 31,
+      "mean": {
+        "typing_speed": 177.21332258064515,
+        "key_press_duration": 100.24564516129033,
+        "key_press_interval": 262.0098387096773,
+        "typing_rhythm_variation": 67.10951612903224,
+        "mouse_speed": 215.93777419354842,
+        "mouse_distance": 5665.829741935483,
+        "click_frequency": 0.24028387096774198,
+        "session_duration": 75.09577419354838
+      },
+      "m2": {
+        "typing_speed": 20829.760158774185,
+        "key_press_duration": 5926.833031096777,
+        "key_press_interval": 76310.46522019351,
+        "typing_rhythm_variation": 3785.8124277419333,
+        "mouse_speed": 35359.29137141934,
+        "mouse_distance": 725614598.3567419,
+        "click_frequency": 0.36778424193548387,
+        "session_duration": 51224.670657419374
+      },
+      "cosine": -20.878381559847046,
+      "sine": 2.6782758168079104
+    },
+    "sample": {
+      "typing_speed": 91.91,
+      "key_press_duration": 64.874,
+      "key_press_interval": 218.921,
+      "typing_rhythm_variation": 47.051,
+      "mouse_speed": 289.858,
+      "mouse_distance": 13130.935,
+      "click_frequency": 0.1284,
+      "session_duration": 85.114
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 12.65
+    }
+  },
+  {
+    "user_id": "U0000082",
+    "session_id": "S00007525",
+    "profile": {
+      "count": 7,
+      "mean": {
+        "typing_speed": 145.241,
+        "key_press_duration": 99.99457142857143,
+        "key_press_interval": 213.25085714285714,
+        "typing_rhythm_variation": 67.706,
+        "mouse_speed": 256.218,
+        "mouse_distance": 8146.207571428572,
+        "click_frequency": 0.2630571428571429,
+        "session_duration": 92.84571428571428
+      },
+      "m2": {
+        "typing_speed": 3194.131326000002,
+        "key_press_duration": 431.6434237142857,
+        "key_press_interval": 2025.815026857143,
+        "typing_rhythm_variation": 1353.0823739999998,
+        "mouse_speed": 15701.081487999996,
+        "mouse_distance": 124132450.61284772,
+        "click_frequency": 0.06938485714285714,
+        "session_duration": 6112.337729428571
+      },
+      "cosine": -4.084432412723475,
+      "sine": 0.7101481077776309
+    },
+    "sample": {
+      "typing_speed": 144.942,
+      "key_press_duration": 72.925,
+      "key_press_interval": 244.249,
+      "typing_rhythm_variation": 41.338,
+      "mouse_speed": 236.775,
+      "mouse_distance": 8156.0,
+      "click_frequency": 0.2025,
+      "session_duration": 107.12
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 1,
+      "failed_attempts": 1,
+      "hour": 12.8
+    }
+  },
+  {
+    "user_id": "U0000598",
+    "session_id": "S00011952",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 299.8693333333333,
+        "key_press_duration": 108.089,
+        "key_press_interval": 268.78366666666665,
+        "typing_rhythm_variation": 73.27433333333333,
+        "mouse_speed": 137.92766666666668,
+        "mouse_distance": 2303.0313333333334,
+        "click_frequency": 0.1295,
+        "session_duration": 55.00866666666667
+      },
+      "m2": {
+        "typing_speed": 1852.2084186666675,
+        "key_press_duration": 322.956482,
+        "key_press_interval": 13457.364932666664,
+        "typing_rhythm_variation": 193.69691466666663,
+        "mouse_speed": 503.9433146666664,
+        "mouse_distance": 2654833.6310446667,
+        "click_frequency": 0.014623820000000001,
+        "session_duration": 223.98334866666664
+      },
+      "cosine": -0.4939756706554956,
+      "sine": 2.0341004854691915
+    },
+    "sample": {
+      "typing_speed": 175.562,
+      "key_press_duration": 219.94,
+      "key_press_interval": 242.725,
+      "typing_rhythm_variation": 87.128,
+      "mouse_speed": 217.23,
+      "mouse_distance": 1529.451,
+      "click_frequency": 0.21,
+      "session_duration": 61.47
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 5,
+      "hour": 12.833333333333334
+    }
+  },
+  {
+    "user_id": "U0006634",
+    "session_id": "S00017596",
+    "profile": {
+      "count": 6,
+      "mean": {
+        "typing_speed": 152.88933333333333,
+        "key_press_duration": 113.84366666666668,
+        "key_press_interval": 230.16566666666668,
+        "typing_rhythm_variation": 44.56566666666667,
+        "mouse_speed": 174.74266666666668,
+        "mouse_distance": 5528.542833333334,
+        "click_frequency": 0.28109999999999996,
+        "session_duration": 78.47283333333333
+      },
+      "m2": {
+        "typing_speed": 2810.446593333334,
+        "key_press_duration": 567.2682133333335,
+        "key_press_interval": 20708.005613333335,
+        "typing_rhythm_variation": 151.90384333333333,
+        "mouse_speed": 1737.7247873333354,
+        "mouse_distance": 40712951.86865084,
+        "click_frequency": 0.10205989999999998,
+        "session_duration": 1709.7411788333325
+      },
+      "cosine": -2.792794143739324,
+      "sine": -3.411344910381974
+    },
+    "sample": {
+      "typing_speed": 115.267,
+      "key_press_duration": 65.069,
+      "key_press_interval": 380.833,
+      "typing_rhythm_variation": 70.899,
+      "mouse_speed": 235.8,
+      "mouse_distance": 18976.553,
+      "click_frequency": 0.3371,
+      "session_duration": 165.557
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 12.85
+    }
+  },
+  {
+    "user_id": "U0003037",
+    "session_id": "S00016250",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 123.45033333333333,
+        "key_press_duration": 61.62533333333334,
+        "key_press_interval": 298.6886666666667,
+        "typing_rhythm_variation": 80.67066666666666,
+        "mouse_speed": 173.90266666666668,
+        "mouse_distance": 1789.6643333333334,
+        "click_frequency": 0.28123333333333334,
+        "session_duration": 83.154
+      },
+      "m2": {
+        "typing_speed": 88.32564866666678,
+        "key_press_duration": 133.1764806666668,
+        "key_press_interval": 8272.182164666669,
+        "typing_rhythm_variation": 928.1503386666666,
+        "mouse_speed": 2757.9386346666697,
+        "mouse_distance": 924095.1623486667,
+        "click_frequency": 0.07842084666666665,
+        "session_duration": 4964.574366
+      },
+      "cosine": -0.8279198348120164,
+      "sine": -1.2917240336956664
+    },
+    "sample": {
+      "typing_speed": 162.947,
+      "key_press_duration": 56.783,
+      "key_press_interval": 254.053,
+      "typing_rhythm_variation": 78.458,
+      "mouse_speed": 277.184,
+      "mouse_distance": 6967.428,
+      "click_frequency": 0.4014,
+      "session_duration": 102.078
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 2,
+      "hour": 12.9
+    }
+  },
+  {
+    "user_id": "U0008348",
+    "session_id": "S00006972",
+    "profile": {
+      "count": 6,
+      "mean": {
+        "typing_speed": 193.40233333333333,
+        "key_press_duration": 107.78800000000001,
+        "key_press_interval": 246.44916666666666,
+        "typing_rhythm_variation": 67.60933333333332,
+        "mouse_speed": 190.08333333333337,
+        "mouse_distance": 5514.696166666667,
+        "click_frequency": 0.26408333333333334,
+        "session_duration": 92.54033333333334
+      },
+      "m2": {
+        "typing_speed": 4567.767967333331,
+        "key_press_duration": 1542.4223019999995,
+        "key_press_interval": 17924.12578683334,
+        "typing_rhythm_variation": 205.2660733333334,
+        "mouse_speed": 2145.8009413333325,
+        "mouse_distance": 49667918.13896682,
+        "click_frequency": 0.03826634833333334,
+        "session_duration": 16663.949883333335
+      },
+      "cosine": -4.31872815067421,
+      "sine": -3.009299118725769
+    },
+    "sample": {
+      "typing_speed": 175.185,
+      "key_press_duration": 113.12,
+      "key_press_interval": 164.912,
+      "typing_rhythm_variation": 58.214,
+      "mouse_speed": 160.722,
+      "mouse_distance": 649.299,
+      "click_frequency": 0.2059,
+      "session_duration": 48.025
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 2,
+      "hour": 13.166666666666666
+    }
+  },
+  {
+    "user_id": "U0002889",
+    "session_id": "S00011378",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 315.63733333333334,
+        "key_press_duration": 48.803666666666665,
+        "key_press_interval": 261.258,
+        "typing_rhythm_variation": 61.52733333333333,
+        "mouse_speed": 305.707,
+        "mouse_distance": 6219.220666666666,
+        "click_frequency": 0.20179999999999998,
+        "session_duration": 80.41166666666666
+      },
+      "m2": {
+        "typing_speed": 458.7147706666673,
+        "key_press_duration": 67.47816466666671,
+        "key_press_interval": 18.86487200000018,
+        "typing_rhythm_variation": 209.40860466666646,
+        "mouse_speed": 12290.002385999996,
+        "mouse_distance": 13802907.797760664,
+        "click_frequency": 0.00023581999999999916,
+        "session_duration": 2833.271712666666
+      },
+      "cosine": -2.2597236212856306,
+      "sine": 1.9466556962901869
+    },
+    "sample": {
+      "typing_speed": 265.761,
+      "key_press_duration": 69.144,
+      "key_press_interval": 242.139,
+      "typing_rhythm_variation": 69.656,
+      "mouse_speed": 299.931,
+      "mouse_distance": 22203.544,
+      "click_frequency": 0.1343,
+      "session_duration": 252.854
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 13.283333333333333
+    }
+  },
+  {
+    "user_id": "U0000473",
+    "session_id": "S00005569",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 124.42175,
+        "key_press_duration": 132.56975,
+        "key_press_interval": 250.01225,
+        "typing_rhythm_variation": 45.776999999999994,
+        "mouse_speed": 349.67475,
+        "mouse_distance": 6923.0830000000005,
+        "click_frequency": 0.22354999999999997,
+        "session_duration": 73.67425
+      },
+      "m2": {
+        "typing_speed": 133.20759274999958,
+        "key_press_duration": 1506.5539047500006,
+        "key_press_interval": 1224.8703707499988,
+        "typing_rhythm_variation": 493.0439100000001,
+        "mouse_speed": 3701.1085867500024,
+        "mouse_distance": 60762925.29269,
+        "click_frequency": 0.020538329999999994,
+        "session_duration": 6099.64711675
+      },
+      "cosine": 0.13308361243680333,
+      "sine": -2.4100316190794513
+    },
+    "sample": {
+      "typing_speed": 146.516,
+      "key_press_duration": 148.479,
+      "key_press_interval": 273.705,
+      "typing_rhythm_variation": 45.866,
+      "mouse_speed": 335.619,
+      "mouse_distance": 12799.194,
+      "click_frequency": 0.0493,
+      "session_duration": 117.517
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 13.3
+    }
+  },
+  {
+    "user_id": "U0007789",
+    "session_id": "S00013087",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 169.77360000000002,
+        "key_press_duration": 89.6926,
+        "key_press_interval": 346.312,
+        "typing_rhythm_variation": 65.6132,
+        "mouse_speed": 184.87460000000002,
+        "mouse_distance": 2876.4880000000003,
+        "click_frequency": 0.17874,
+        "session_duration": 57.1378
+      },
+      "m2": {
+        "typing_speed": 4293.046107199999,
+        "key_press_duration": 429.8215112000002,
+        "key_press_interval": 18059.093701999995,
+        "typing_rhythm_variation": 104.28029480000002,
+        "mouse_speed": 2505.534615200002,
+        "mouse_distance": 10575997.726178002,
+        "click_frequency": 0.03689371200000001,
+        "session_duration": 2263.7290408
+      },
+      "cosine": -2.9593065099134708,
+      "sine": -2.547303550639255
+    },
+    "sample": {
+      "typing_speed": 177.114,
+      "key_press_duration": 80.119,
+      "key_press_interval": 317.036,
+      "typing_rhythm_variation": 48.489,
+      "mouse_speed": 202.152,
+      "mouse_distance": 621.016,
+      "click_frequency": 0.2055,
+      "session_duration": 44.683
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 3,
+      "hour": 13.316666666666666
+    }
+  },
+  {
+    "user_id": "U0005728",
+    "session_id": "S00011229",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 156.03266666666664,
+        "key_press_duration": 86.40866666666668,
+        "key_press_interval": 216.20033333333333,
+        "typing_rhythm_variation": 26.017666666666667,
+        "mouse_speed": 210.51666666666665,
+        "mouse_distance": 5485.718333333332,
+        "click_frequency": 0.14170000000000002,
+        "session_duration": 73.14333333333333
+      },
+      "m2": {
+        "typing_speed": 470.47888266666547,
+        "key_press_duration": 339.2282086666671,
+        "key_press_interval": 51.077184666666504,
+        "typing_rhythm_variation": 2.389608666666665,
+        "mouse_speed": 6203.189060666665,
+        "mouse_distance": 84719989.14060867,
+        "click_frequency": 0.008434980000000002,
+        "session_duration": 1824.087178666667
+      },
+      "cosine": -2.709385723412384,
+      "sine": -0.186286731845787
+    },
+    "sample": {
+      "typing_speed": 126.422,
+      "key_press_duration": 66.367,
+      "key_press_interval": 199.951,
+      "typing_rhythm_variation": 24.264,
+      "mouse_speed": 145.325,
+      "mouse_distance": 1107.905,
+      "click_frequency": 0.2988,
+      "session_duration": 20.814
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 13.433333333333334
+    }
+  },
+  {
+    "user_id": "U0003366",
+    "session_id": "S00006945",
+    "profile": {
+      "count": 58,
+      "mean": {
+        "typing_speed": 149.53167241379307,
+        "key_press_duration": 107.5391379310345,
+        "key_press_interval": 212.2233793103448,
+        "typing_rhythm_variation": 58.714258620689655,
+        "mouse_speed": 226.42965517241385,
+        "mouse_distance": 5214.48977586207,
+        "click_frequency": 0.21229137931034478,
+        "session_duration": 84.12510344827588
+      },
+      "m2": {
+        "typing_speed": 51660.198548775865,
+        "key_press_duration": 13968.46813089655,
+        "key_press_interval": 94037.58739565515,
+        "typing_rhythm_variation": 3722.67384712069,
+        "mouse_speed": 91951.06350110342,
+        "mouse_distance": 2146947930.3036478,
+        "click_frequency": 0.8366061456896553,
+        "session_duration": 184120.86271937922
+      },
+      "cosine": -27.77554121495311,
+      "sine": 34.527410572662525
+    },
+    "sample": {
+      "typing_speed": 180.687,
+      "key_press_duration": 103.864,
+      "key_press_interval": 225.375,
+      "typing_rhythm_variation": 51.744,
+      "mouse_speed": 290.608,
+      "mouse_distance": 3837.652,
+      "click_frequency": 0.1516,
+      "session_duration": 79.667
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 13.516666666666667
+    }
+  },
+  {
+    "user_id": "U0000753",
+    "session_id": "S00007436",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 176.35675,
+        "key_press_duration": 69.02699999999999,
+        "key_press_interval": 213.32475,
+        "typing_rhythm_variation": 51.92125,
+        "mouse_speed": 306.17825,
+        "mouse_distance": 5834.018499999999,
+        "click_frequency": 0.20304999999999998,
+        "session_duration": 50.48525
+      },
+      "m2": {
+        "typing_speed": 1203.7712027499995,
+        "key_press_duration": 189.95317199999982,
+        "key_press_interval": 7401.744602749999,
+        "typing_rhythm_variation": 86.06950074999993,
+        "mouse_speed": 2624.1512327500004,
+        "mouse_distance": 12833086.546049003,
+        "click_frequency": 0.04181868999999999,
+        "session_duration": 440.34711074999996
+      },
+      "cosine": 0.9300075012863532,
+      "sine": -1.8274037095733044
+    },
+    "sample": {
+      "typing_speed": 155.282,
+      "key_press_duration": 147.202,
+      "key_press_interval": 297.082,
+      "typing_rhythm_variation": 49.499,
+      "mouse_speed": 336.5,
+      "mouse_distance": 5386.228,
+      "click_frequency": 0.1773,
+      "session_duration": 39.046
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 13.566666666666666
+    }
+  },
+  {
+    "user_id": "U0005676",
+    "session_id": "S00005069",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 225.20199999999997,
+        "key_press_duration": 105.86574999999999,
+        "key_press_interval": 265.94875,
+        "typing_rhythm_variation": 101.05375000000001,
+        "mouse_speed": 166.07475,
+        "mouse_distance": 3895.2149999999997,
+        "click_frequency": 0.32725000000000004,
+        "session_duration": 71.34225
+      },
+      "m2": {
+        "typing_speed": 12176.294809999989,
+        "key_press_duration": 72.19390475000006,
+        "key_press_interval": 14591.92685675,
+        "typing_rhythm_variation": 421.3366167499998,
+        "mouse_speed": 2502.828886749999,
+        "mouse_distance": 5034794.99783,
+        "click_frequency": 0.028474690000000004,
+        "session_duration": 2226.02292475
+      },
+      "cosine": -3.7340561595089232,
+      "sine": -1.0790359070221833
+    },
+    "sample": {
+      "typing_speed": 435.608,
+      "key_press_duration": 131.283,
+      "key_press_interval": 248.748,
+      "typing_rhythm_variation": 148.379,
+      "mouse_speed": 163.495,
+      "mouse_distance": 921.454,
+      "click_frequency": 0.0361,
+      "session_duration": 79.448
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 13.616666666666667
+    }
+  },
+  {
+    "user_id": "U0004156",
+    "session_id": "S00003335",
+    "profile": {
+      "count": 9,
+      "mean": {
+        "typing_speed": 129.9471111111111,
+        "key_press_duration": 85.29366666666667,
+        "key_press_interval": 413.3782222222222,
+        "typing_rhythm_variation": 73.8081111111111,
+        "mouse_speed": 178.69722222222225,
+        "mouse_distance": 3570.1035555555554,
+        "click_frequency": 0.1693666666666667,
+        "session_duration": 59.105444444444444
+      },
+      "m2": {
+        "typing_speed": 6728.153370888891,
+        "key_press_duration": 1296.2265120000002,
+        "key_press_interval": 97476.85933355559,
+        "typing_rhythm_variation": 554.5135168888894,
+        "mouse_speed": 6315.854833555554,
+        "mouse_distance": 146659523.58532426,
+        "click_frequency": 0.06103394000000003,
+        "session_duration": 13063.015294222223
+      },
+      "cosine": -6.089944342980695,
+      "sine": -3.421303575806335
+    },
+    "sample": {
+      "typing_speed": 252.724,
+      "key_press_duration": 166.801,
+      "key_press_interval": 323.865,
+      "typing_rhythm_variation": 38.085,
+      "mouse_speed": 492.679,
+      "mouse_distance": 8283.371,
+      "click_frequency": 0.1733,
+      "session_duration": 105.426
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 13.633333333333333
+    }
+  },
+  {
+    "user_id": "U0004875",
+    "session_id": "S00014021",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 195.72133333333335,
+        "key_press_duration": 104.38033333333333,
+        "key_press_interval": 224.00400000000002,
+        "typing_rhythm_variation": 54.242333333333335,
+        "mouse_speed": 155.65933333333334,
+        "mouse_distance": 4203.981666666667,
+        "click_frequency": 0.25673333333333337,
+        "session_duration": 101.94833333333334
+      },
+      "m2": {
+        "typing_speed": 1793.4566006666653,
+        "key_press_duration": 491.9967006666667,
+        "key_press_interval": 2480.698225999999,
+        "typing_rhythm_variation": 375.06746066666676,
+        "mouse_speed": 876.0558746666677,
+        "mouse_distance": 9397295.382816665,
+        "click_frequency": 0.07312292666666667,
+        "session_duration": 3611.614090666667
+      },
+      "cosine": -0.46661877540781876,
+      "sine": -2.7441860607752506
+    },
+    "sample": {
+      "typing_speed": 166.514,
+      "key_press_duration": 92.192,
+      "key_press_interval": 232.141,
+      "typing_rhythm_variation": 34.885,
+      "mouse_speed": 282.282,
+      "mouse_distance": 11024.126,
+      "click_frequency": 0.3738,
+      "session_duration": 91.873
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 4,
+      "hour": 13.65
+    }
+  },
+  {
+    "user_id": "U0008234",
+    "session_id": "S00004213",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 233.94033333333334,
+        "key_press_duration": 128.45566666666667,
+        "key_press_interval": 151.09166666666667,
+        "typing_rhythm_variation": 61.71666666666667,
+        "mouse_speed": 167.88766666666666,
+        "mouse_distance": 5733.023,
+        "click_frequency": 0.25603333333333333,
+        "session_duration": 89.41866666666667
+      },
+      "m2": {
+        "typing_speed": 110.2680326666667,
+        "key_press_duration": 781.3162246666661,
+        "key_press_interval": 2210.586252666666,
+        "typing_rhythm_variation": 183.74793266666663,
+        "mouse_speed": 93.85876066666707,
+        "mouse_distance": 368268.94869799993,
+        "click_frequency": 0.06317672666666668,
+        "session_duration": 2297.4866086666652
+      },
+      "cosine": -1.840283415170248,
+      "sine": -0.40448090030868233
+    },
+    "sample": {
+      "typing_speed": 233.696,
+      "key_press_duration": 126.619,
+      "key_press_interval": 160.846,
+      "typing_rhythm_variation": 98.915,
+      "mouse_speed": 190.408,
+      "mouse_distance": 1050.664,
+      "click_frequency": 0.2936,
+      "session_duration": 11.477
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 13.783333333333333
+    }
+  },
+  {
+    "user_id": "U0009920",
+    "session_id": "S00018638",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 140.40975,
+        "key_press_duration": 57.10275,
+        "key_press_interval": 497.94925,
+        "typing_rhythm_variation": 97.5635,
+        "mouse_speed": 158.18275,
+        "mouse_distance": 6129.03025,
+        "click_frequency": 0.257025,
+        "session_duration": 90.02775
+      },
+      "m2": {
+        "typing_speed": 1090.7622507499993,
+        "key_press_duration": 146.36108674999986,
+        "key_press_interval": 11588.124788750003,
+        "typing_rhythm_variation": 1352.7454049999997,
+        "mouse_speed": 275.54282675000024,
+        "mouse_distance": 19179515.54905075,
+        "click_frequency": 0.0395552275,
+        "session_duration": 1627.5953727499998
+      },
+      "cosine": -2.386282845126737,
+      "sine": -2.7035810373321723
+    },
+    "sample": {
+      "typing_speed": 122.528,
+      "key_press_duration": 73.808,
+      "key_press_interval": 637.111,
+      "typing_rhythm_variation": 70.89,
+      "mouse_speed": 146.27,
+      "mouse_distance": 2303.871,
+      "click_frequency": 0.298,
+      "session_duration": 173.744
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 13.816666666666666
+    }
+  },
+  {
+    "user_id": "U0005678",
+    "session_id": "S00000864",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 182.59725,
+        "key_press_duration": 91.83125,
+        "key_press_interval": 281.6445,
+        "typing_rhythm_variation": 28.792499999999997,
+        "mouse_speed": 210.29875,
+        "mouse_distance": 2758.97925,
+        "click_frequency": 0.148275,
+        "session_duration": 66.03625
+      },
+      "m2": {
+        "typing_speed": 3007.1363147500024,
+        "key_press_duration": 1100.8977347500006,
+        "key_press_interval": 9190.425669000004,
+        "typing_rhythm_variation": 21.155248999999976,
+        "mouse_speed": 5633.816150750001,
+        "mouse_distance": 14682861.547746748,
+        "click_frequency": 0.007720687499999999,
+        "session_duration": 7977.17671475
+      },
+      "cosine": -3.290208908898599,
+      "sine": 2.008524931317206
+    },
+    "sample": {
+      "typing_speed": 203.707,
+      "key_press_duration": 130.136,
+      "key_press_interval": 459.961,
+      "typing_rhythm_variation": 42.209,
+      "mouse_speed": 256.113,
+      "mouse_distance": 6385.275,
+      "click_frequency": 0.1226,
+      "session_duration": 48.596
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 13.866666666666667
+    }
+  },
+  {
+    "user_id": "U0004156",
+    "session_id": "S00010382",
+    "profile": {
+      "count": 9,
+      "mean": {
+        "typing_speed": 129.9471111111111,
+        "key_press_duration": 85.29366666666667,
+        "key_press_interval": 413.3782222222222,
+        "typing_rhythm_variation": 73.8081111111111,
+        "mouse_speed": 178.69722222222225,
+        "mouse_distance": 3570.1035555555554,
+        "click_frequency": 0.1693666666666667,
+        "session_duration": 59.105444444444444
+      },
+      "m2": {
+        "typing_speed": 6728.153370888891,
+        "key_press_duration": 1296.2265120000002,
+        "key_press_interval": 97476.85933355559,
+        "typing_rhythm_variation": 554.5135168888894,
+        "mouse_speed": 6315.854833555554,
+        "mouse_distance": 146659523.58532426,
+        "click_frequency": 0.06103394000000003,
+        "session_duration": 13063.015294222223
+      },
+      "cosine": -6.089944342980695,
+      "sine": -3.421303575806335
+    },
+    "sample": {
+      "typing_speed": 98.474,
+      "key_press_duration": 130.081,
+      "key_press_interval": 459.755,
+      "typing_rhythm_variation": 88.978,
+      "mouse_speed": 161.732,
+      "mouse_distance": 2191.649,
+      "click_frequency": 0.3516,
+      "session_duration": 53.284
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 13.916666666666666
+    }
+  },
+  {
+    "user_id": "U0007422",
+    "session_id": "S00009131",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 128.80733333333333,
+        "key_press_duration": 98.30033333333333,
+        "key_press_interval": 266.0106666666667,
+        "typing_rhythm_variation": 62.48033333333333,
+        "mouse_speed": 255.12866666666667,
+        "mouse_distance": 11792.223666666669,
+        "click_frequency": 0.24580000000000002,
+        "session_duration": 111.59300000000002
+      },
+      "m2": {
+        "typing_speed": 98.27469266666655,
+        "key_press_duration": 22.27105866666674,
+        "key_press_interval": 1042.3081806666657,
+        "typing_rhythm_variation": 15.009788666666672,
+        "mouse_speed": 1250.8198106666675,
+        "mouse_distance": 225208045.77935275,
+        "click_frequency": 0.026886140000000003,
+        "session_duration": 12001.435134000003
+      },
+      "cosine": -2.3540910226386105,
+      "sine": -0.5503089097585698
+    },
+    "sample": {
+      "typing_speed": 147.208,
+      "key_press_duration": 117.839,
+      "key_press_interval": 338.302,
+      "typing_rhythm_variation": 60.204,
+      "mouse_speed": 264.617,
+      "mouse_distance": 984.117,
+      "click_frequency": 0.2822,
+      "session_duration": 70.751
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 13.966666666666667
+    }
+  },
+  {
+    "user_id": "U0003825",
+    "session_id": "S00004371",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 234.95533333333333,
+        "key_press_duration": 113.74933333333333,
+        "key_press_interval": 237.70466666666664,
+        "typing_rhythm_variation": 45.419666666666664,
+        "mouse_speed": 238.08733333333333,
+        "mouse_distance": 5667.525,
+        "click_frequency": 0.12633333333333333,
+        "session_duration": 57.63166666666667
+      },
+      "m2": {
+        "typing_speed": 7318.05809266667,
+        "key_press_duration": 1176.9458806666669,
+        "key_press_interval": 46.63208466666639,
+        "typing_rhythm_variation": 8.716352666666651,
+        "mouse_speed": 2235.4936886666674,
+        "mouse_distance": 41451531.045398,
+        "click_frequency": 0.009718886666666666,
+        "session_duration": 264.35558066666664
+      },
+      "cosine": -2.7096177946435813,
+      "sine": -1.0753276021728848
+    },
+    "sample": {
+      "typing_speed": 202.678,
+      "key_press_duration": 103.439,
+      "key_press_interval": 380.605,
+      "typing_rhythm_variation": 45.795,
+      "mouse_speed": 277.941,
+      "mouse_distance": 1270.342,
+      "click_frequency": 0.3218,
+      "session_duration": 35.161
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 14.0
+    }
+  },
+  {
+    "user_id": "U0009338",
+    "session_id": "S00002976",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 125.0405,
+        "key_press_duration": 112.28175,
+        "key_press_interval": 443.678,
+        "typing_rhythm_variation": 55.838,
+        "mouse_speed": 186.48575,
+        "mouse_distance": 3519.43175,
+        "click_frequency": 0.177625,
+        "session_duration": 72.78025
+      },
+      "m2": {
+        "typing_speed": 1986.124109,
+        "key_press_duration": 1061.6016747500003,
+        "key_press_interval": 1106.3513960000018,
+        "typing_rhythm_variation": 87.23331799999995,
+        "mouse_speed": 52.451684749999934,
+        "mouse_distance": 9467130.832814751,
+        "click_frequency": 0.0016674674999999986,
+        "session_duration": 5221.29126475
+      },
+      "cosine": 0.41039545332004446,
+      "sine": -1.460467517216557
+    },
+    "sample": {
+      "typing_speed": 156.437,
+      "key_press_duration": 104.986,
+      "key_press_interval": 470.795,
+      "typing_rhythm_variation": 46.854,
+      "mouse_speed": 189.381,
+      "mouse_distance": 6126.921,
+      "click_frequency": 0.2857,
+      "session_duration": 59.725
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.016666666666667
+    }
+  },
+  {
+    "user_id": "U0006767",
+    "session_id": "S00016397",
+    "profile": {
+      "count": 9,
+      "mean": {
+        "typing_speed": 142.86533333333335,
+        "key_press_duration": 135.70277777777778,
+        "key_press_interval": 188.3798888888889,
+        "typing_rhythm_variation": 95.71499999999999,
+        "mouse_speed": 214.97055555555556,
+        "mouse_distance": 7241.316666666667,
+        "click_frequency": 0.20935555555555557,
+        "session_duration": 87.62366666666667
+      },
+      "m2": {
+        "typing_speed": 5149.637522,
+        "key_press_duration": 7346.060505555555,
+        "key_press_interval": 15746.28160088889,
+        "typing_rhythm_variation": 2833.8144400000006,
+        "mouse_speed": 12360.311376222224,
+        "mouse_distance": 247177866.05148003,
+        "click_frequency": 0.07377246222222224,
+        "session_duration": 14144.387875999997
+      },
+      "cosine": -1.9446594131589783,
+      "sine": -2.8986226252476546
+    },
+    "sample": {
+      "typing_speed": 169.048,
+      "key_press_duration": 152.171,
+      "key_press_interval": 216.845,
+      "typing_rhythm_variation": 83.312,
+      "mouse_speed": 251.087,
+      "mouse_distance": 1564.135,
+      "click_frequency": 0.3874,
+      "session_duration": 33.096
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.05
+    }
+  },
+  {
+    "user_id": "U0008801",
+    "session_id": "S00014076",
+    "profile": {
+      "count": 6,
+      "mean": {
+        "typing_speed": 150.9145,
+        "key_press_duration": 90.853,
+        "key_press_interval": 315.826,
+        "typing_rhythm_variation": 79.87016666666668,
+        "mouse_speed": 184.17033333333336,
+        "mouse_distance": 3991.5656666666664,
+        "click_frequency": 0.23895,
+        "session_duration": 99.09133333333335
+      },
+      "m2": {
+        "typing_speed": 2783.9198514999985,
+        "key_press_duration": 4528.252203999999,
+        "key_press_interval": 4249.499048,
+        "typing_rhythm_variation": 1165.5458048333332,
+        "mouse_speed": 2737.59930733333,
+        "mouse_distance": 116072249.90369134,
+        "click_frequency": 0.08913605499999999,
+        "session_duration": 33878.883001333335
+      },
+      "cosine": 5.313521570180249,
+      "sine": 1.9767423180511046
+    },
+    "sample": {
+      "typing_speed": 334.118,
+      "key_press_duration": 98.537,
+      "key_press_interval": 171.285,
+      "typing_rhythm_variation": 49.04,
+      "mouse_speed": 306.491,
+      "mouse_distance": 8568.073,
+      "click_frequency": 0.0487,
+      "session_duration": 56.606
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.066666666666666
+    }
+  },
+  {
+    "user_id": "U0003344",
+    "session_id": "S00001049",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 183.715,
+        "key_press_duration": 69.06933333333333,
+        "key_press_interval": 231.62366666666665,
+        "typing_rhythm_variation": 68.77666666666667,
+        "mouse_speed": 346.11333333333334,
+        "mouse_distance": 15466.670666666667,
+        "click_frequency": 0.3440666666666667,
+        "session_duration": 114.21166666666666
+      },
+      "m2": {
+        "typing_speed": 1686.153698000001,
+        "key_press_duration": 758.4705086666665,
+        "key_press_interval": 99.97928466666653,
+        "typing_rhythm_variation": 217.7073846666666,
+        "mouse_speed": 4012.1653946666684,
+        "mouse_distance": 36349327.558018684,
+        "click_frequency": 0.01587664666666666,
+        "session_duration": 4851.79240266667
+      },
+      "cosine": -1.8525263840994153,
+      "sine": 1.6456879827542945
+    },
+    "sample": {
+      "typing_speed": 173.794,
+      "key_press_duration": 93.503,
+      "key_press_interval": 336.918,
+      "typing_rhythm_variation": 40.702,
+      "mouse_speed": 287.38,
+      "mouse_distance": 2619.157,
+      "click_frequency": 0.3544,
+      "session_duration": 30.438
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.1
+    }
+  },
+  {
+    "user_id": "U0005390",
+    "session_id": "S00007585",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 173.29333333333332,
+        "key_press_duration": 54.533,
+        "key_press_interval": 220.43366666666665,
+        "typing_rhythm_variation": 84.114,
+        "mouse_speed": 246.7,
+        "mouse_distance": 9203.709333333332,
+        "click_frequency": 0.2594666666666667,
+        "session_duration": 74.65066666666667
+      },
+      "m2": {
+        "typing_speed": 1111.5438286666667,
+        "key_press_duration": 45.54785000000002,
+        "key_press_interval": 9363.555884666664,
+        "typing_rhythm_variation": 589.2127619999997,
+        "mouse_speed": 1862.1436859999994,
+        "mouse_distance": 70525161.81318067,
+        "click_frequency": 0.04740740666666668,
+        "session_duration": 2728.588160666666
+      },
+      "cosine": 0.08015038180664202,
+      "sine": -2.0715121123129645
+    },
+    "sample": {
+      "typing_speed": 160.045,
+      "key_press_duration": 67.559,
+      "key_press_interval": 184.655,
+      "typing_rhythm_variation": 81.724,
+      "mouse_speed": 226.34,
+      "mouse_distance": 2764.871,
+      "click_frequency": 0.3518,
+      "session_duration": 94.369
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 14.116666666666667
+    }
+  },
+  {
+    "user_id": "U0009501",
+    "session_id": "S00003320",
+    "profile": {
+      "count": 11,
+      "mean": {
+        "typing_speed": 261.33336363636363,
+        "key_press_duration": 141.24645454545455,
+        "key_press_interval": 665.1596363636364,
+        "typing_rhythm_variation": 48.35045454545454,
+        "mouse_speed": 313.10499999999996,
+        "mouse_distance": 6503.490363636363,
+        "click_frequency": 0.22614545454545457,
+        "session_duration": 71.65109090909091
+      },
+      "m2": {
+        "typing_speed": 21370.188708545436,
+        "key_press_duration": 6835.290168727272,
+        "key_press_interval": 197318.0085365454,
+        "typing_rhythm_variation": 256.9071607272725,
+        "mouse_speed": 28340.658598,
+        "mouse_distance": 191638254.85401058,
+        "click_frequency": 0.09412850727272724,
+        "session_duration": 11407.517580909094
+      },
+      "cosine": 6.55524640659934,
+      "sine": -0.9552545126298437
+    },
+    "sample": {
+      "typing_speed": 209.388,
+      "key_press_duration": 116.486,
+      "key_press_interval": 489.495,
+      "typing_rhythm_variation": 44.111,
+      "mouse_speed": 177.614,
+      "mouse_distance": 5095.755,
+      "click_frequency": 0.3387,
+      "session_duration": 66.11
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 2,
+      "hour": 14.15
+    }
+  },
+  {
+    "user_id": "U0001324",
+    "session_id": "S00019537",
+    "profile": {
+      "count": 9,
+      "mean": {
+        "typing_speed": 258.62822222222223,
+        "key_press_duration": 73.42344444444444,
+        "key_press_interval": 448.624,
+        "typing_rhythm_variation": 66.40111111111112,
+        "mouse_speed": 278.4518888888889,
+        "mouse_distance": 5596.536555555555,
+        "click_frequency": 0.26534444444444444,
+        "session_duration": 69.60055555555554
+      },
+      "m2": {
+        "typing_speed": 17667.634947555554,
+        "key_press_duration": 3061.6238562222225,
+        "key_press_interval": 39982.87948000001,
+        "typing_rhythm_variation": 1073.4561988888893,
+        "mouse_speed": 1960.519714888896,
+        "mouse_distance": 196466036.1622602,
+        "click_frequency": 0.09686838222222222,
+        "session_duration": 11244.418228222221
+      },
+      "cosine": -5.833396247982813,
+      "sine": -5.131673154556852
+    },
+    "sample": {
+      "typing_speed": 284.159,
+      "key_press_duration": 100.887,
+      "key_press_interval": 385.202,
+      "typing_rhythm_variation": 65.664,
+      "mouse_speed": 233.998,
+      "mouse_distance": 2668.796,
+      "click_frequency": 0.3293,
+      "session_duration": 25.648
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.183333333333334
+    }
+  },
+  {
+    "user_id": "U0006381",
+    "session_id": "S00010130",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 118.08366666666667,
+        "key_press_duration": 79.203,
+        "key_press_interval": 317.81433333333337,
+        "typing_rhythm_variation": 50.72233333333333,
+        "mouse_speed": 368.98766666666666,
+        "mouse_distance": 11900.812666666667,
+        "click_frequency": 0.2037,
+        "session_duration": 91.30133333333333
+      },
+      "m2": {
+        "typing_speed": 309.56437266666643,
+        "key_press_duration": 61.943802000000034,
+        "key_press_interval": 1202.4810806666678,
+        "typing_rhythm_variation": 25.718844666666634,
+        "mouse_speed": 6491.348016666664,
+        "mouse_distance": 11955991.336384669,
+        "click_frequency": 0.002233519999999999,
+        "session_duration": 1259.2946326666665
+      },
+      "cosine": -0.7654129101849833,
+      "sine": 0.5563173515136535
+    },
+    "sample": {
+      "typing_speed": 115.207,
+      "key_press_duration": 83.8,
+      "key_press_interval": 245.521,
+      "typing_rhythm_variation": 61.368,
+      "mouse_speed": 382.34,
+      "mouse_distance": 2714.842,
+      "click_frequency": 0.0919,
+      "session_duration": 43.32
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.266666666666667
+    }
+  },
+  {
+    "user_id": "U0008664",
+    "session_id": "S00007697",
+    "profile": {
+      "count": 13,
+      "mean": {
+        "typing_speed": 128.6316923076923,
+        "key_press_duration": 79.59107692307691,
+        "key_press_interval": 288.8186153846154,
+        "typing_rhythm_variation": 66.37015384615385,
+        "mouse_speed": 327.02784615384616,
+        "mouse_distance": 5960.14246153846,
+        "click_frequency": 0.21328461538461538,
+        "session_duration": 60.99415384615384
+      },
+      "m2": {
+        "typing_speed": 3256.320616769231,
+        "key_press_duration": 3029.072644923077,
+        "key_press_interval": 85069.38248907693,
+        "typing_rhythm_variation": 1268.2203016923072,
+        "mouse_speed": 61040.64806769231,
+        "mouse_distance": 671435842.659891,
+        "click_frequency": 0.1187058569230769,
+        "session_duration": 22214.365185692306
+      },
+      "cosine": -8.515048121210988,
+      "sine": -2.483629011954717
+    },
+    "sample": {
+      "typing_speed": 138.957,
+      "key_press_duration": 103.821,
+      "key_press_interval": 464.111,
+      "typing_rhythm_variation": 47.927,
+      "mouse_speed": 329.042,
+      "mouse_distance": 14717.554,
+      "click_frequency": 0.055,
+      "session_duration": 123.648
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.266666666666667
+    }
+  },
+  {
+    "user_id": "U0001176",
+    "session_id": "S00002219",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 109.90333333333334,
+        "key_press_duration": 78.74766666666666,
+        "key_press_interval": 351.7583333333333,
+        "typing_rhythm_variation": 31.756666666666668,
+        "mouse_speed": 229.138,
+        "mouse_distance": 3717.821999999999,
+        "click_frequency": 0.2131,
+        "session_duration": 56.957
+      },
+      "m2": {
+        "typing_speed": 580.8847786666663,
+        "key_press_duration": 138.0412826666667,
+        "key_press_interval": 3667.90941066667,
+        "typing_rhythm_variation": 49.75201066666668,
+        "mouse_speed": 1541.0319440000005,
+        "mouse_distance": 28213155.094362,
+        "click_frequency": 0.05792513999999999,
+        "session_duration": 639.503606
+      },
+      "cosine": -2.9480570577158267,
+      "sine": -0.4017149441727476
+    },
+    "sample": {
+      "typing_speed": 306.68,
+      "key_press_duration": 110.956,
+      "key_press_interval": 334.718,
+      "typing_rhythm_variation": 34.344,
+      "mouse_speed": 295.361,
+      "mouse_distance": 19813.944,
+      "click_frequency": 0.3406,
+      "session_duration": 134.73
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 14.366666666666667
+    }
+  },
+  {
+    "user_id": "U0009119",
+    "session_id": "S00002055",
+    "profile": {
+      "count": 11,
+      "mean": {
+        "typing_speed": 134.04772727272726,
+        "key_press_duration": 109.73945454545455,
+        "key_press_interval": 253.31336363636365,
+        "typing_rhythm_variation": 48.57763636363636,
+        "mouse_speed": 238.02345454545454,
+        "mouse_distance": 5856.251272727273,
+        "click_frequency": 0.19015454545454546,
+        "session_duration": 77.10827272727273
+      },
+      "m2": {
+        "typing_speed": 4483.57904618182,
+        "key_press_duration": 4897.069094727272,
+        "key_press_interval": 10525.955280545451,
+        "typing_rhythm_variation": 474.08702654545465,
+        "mouse_speed": 12779.108998727275,
+        "mouse_distance": 110984377.91512418,
+        "click_frequency": 0.06311350727272726,
+        "session_duration": 7581.381830181817
+      },
+      "cosine": -1.1752147137172602,
+      "sine": -9.35166519733453
+    },
+    "sample": {
+      "typing_speed": 105.882,
+      "key_press_duration": 121.339,
+      "key_press_interval": 269.142,
+      "typing_rhythm_variation": 47.684,
+      "mouse_speed": 220.994,
+      "mouse_distance": 11381.448,
+      "click_frequency": 0.2401,
+      "session_duration": 115.014
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.45
+    }
+  },
+  {
+    "user_id": "U0007979",
+    "session_id": "S00012311",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 144.797,
+        "key_press_duration": 120.51820000000001,
+        "key_press_interval": 289.6438,
+        "typing_rhythm_variation": 55.6094,
+        "mouse_speed": 129.7148,
+        "mouse_distance": 998.3966,
+        "click_frequency": 0.24354000000000003,
+        "session_duration": 47.428
+      },
+      "m2": {
+        "typing_speed": 2302.3582659999993,
+        "key_press_duration": 1910.8725668000002,
+        "key_press_interval": 11797.036780799997,
+        "typing_rhythm_variation": 197.64457520000002,
+        "mouse_speed": 875.4848308,
+        "mouse_distance": 1174733.0256572,
+        "click_frequency": 0.01709523200000001,
+        "session_duration": 7433.426509999999
+      },
+      "cosine": -4.625258210944029,
+      "sine": -1.5108484922916703
+    },
+    "sample": {
+      "typing_speed": 136.962,
+      "key_press_duration": 95.76,
+      "key_press_interval": 328.528,
+      "typing_rhythm_variation": 53.661,
+      "mouse_speed": 126.937,
+      "mouse_distance": 3007.544,
+      "click_frequency": 0.4128,
+      "session_duration": 45.937
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.466666666666667
+    }
+  },
+  {
+    "user_id": "U0007539",
+    "session_id": "S00011763",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 202.33633333333333,
+        "key_press_duration": 95.377,
+        "key_press_interval": 222.31666666666666,
+        "typing_rhythm_variation": 44.239666666666665,
+        "mouse_speed": 284.659,
+        "mouse_distance": 25433.32833333334,
+        "click_frequency": 0.3490333333333333,
+        "session_duration": 278.2943333333333
+      },
+      "m2": {
+        "typing_speed": 2104.7991206666647,
+        "key_press_duration": 62.28145799999993,
+        "key_press_interval": 1091.8891286666665,
+        "typing_rhythm_variation": 54.28453266666668,
+        "mouse_speed": 1173.300728,
+        "mouse_distance": 604264622.2954289,
+        "click_frequency": 0.0035621066666666644,
+        "session_duration": 99670.45604466664
+      },
+      "cosine": -1.4127303867982484,
+      "sine": -2.628490313526023
+    },
+    "sample": {
+      "typing_speed": 174.273,
+      "key_press_duration": 104.692,
+      "key_press_interval": 212.795,
+      "typing_rhythm_variation": 54.12,
+      "mouse_speed": 249.884,
+      "mouse_distance": 5774.781,
+      "click_frequency": 0.3686,
+      "session_duration": 98.747
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.55
+    }
+  },
+  {
+    "user_id": "U0006293",
+    "session_id": "S00001861",
+    "profile": {
+      "count": 7,
+      "mean": {
+        "typing_speed": 188.66642857142855,
+        "key_press_duration": 83.33671428571427,
+        "key_press_interval": 227.69528571428572,
+        "typing_rhythm_variation": 47.60142857142857,
+        "mouse_speed": 265.4787142857143,
+        "mouse_distance": 6241.963857142857,
+        "click_frequency": 0.25851428571428575,
+        "session_duration": 74.20185714285714
+      },
+      "m2": {
+        "typing_speed": 3905.8010057142906,
+        "key_press_duration": 3353.4429114285695,
+        "key_press_interval": 2902.9420154285713,
+        "typing_rhythm_variation": 302.8109737142859,
+        "mouse_speed": 20377.319415428567,
+        "mouse_distance": 178258731.94343284,
+        "click_frequency": 0.10642798857142857,
+        "session_duration": 6138.323258857145
+      },
+      "cosine": -5.741283422368379,
+      "sine": -3.851734406323918
+    },
+    "sample": {
+      "typing_speed": 256.14,
+      "key_press_duration": 91.754,
+      "key_press_interval": 217.797,
+      "typing_rhythm_variation": 44.393,
+      "mouse_speed": 332.511,
+      "mouse_distance": 5925.639,
+      "click_frequency": 0.4156,
+      "session_duration": 57.605
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 14.566666666666666
+    }
+  },
+  {
+    "user_id": "U0008664",
+    "session_id": "S00019511",
+    "profile": {
+      "count": 13,
+      "mean": {
+        "typing_speed": 128.6316923076923,
+        "key_press_duration": 79.59107692307691,
+        "key_press_interval": 288.8186153846154,
+        "typing_rhythm_variation": 66.37015384615385,
+        "mouse_speed": 327.02784615384616,
+        "mouse_distance": 5960.14246153846,
+        "click_frequency": 0.21328461538461538,
+        "session_duration": 60.99415384615384
+      },
+      "m2": {
+        "typing_speed": 3256.320616769231,
+        "key_press_duration": 3029.072644923077,
+        "key_press_interval": 85069.38248907693,
+        "typing_rhythm_variation": 1268.2203016923072,
+        "mouse_speed": 61040.64806769231,
+        "mouse_distance": 671435842.659891,
+        "click_frequency": 0.1187058569230769,
+        "session_duration": 22214.365185692306
+      },
+      "cosine": -8.515048121210988,
+      "sine": -2.483629011954717
+    },
+    "sample": {
+      "typing_speed": 82.139,
+      "key_press_duration": 115.431,
+      "key_press_interval": 352.176,
+      "typing_rhythm_variation": 86.363,
+      "mouse_speed": 331.921,
+      "mouse_distance": 13923.526,
+      "click_frequency": 0.1775,
+      "session_duration": 82.039
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 14.6
+    }
+  },
+  {
+    "user_id": "U0006455",
+    "session_id": "S00009321",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 181.35666666666665,
+        "key_press_duration": 115.773,
+        "key_press_interval": 294.881,
+        "typing_rhythm_variation": 42.51133333333333,
+        "mouse_speed": 213.95666666666665,
+        "mouse_distance": 8263.448999999999,
+        "click_frequency": 0.13836666666666667,
+        "session_duration": 87.39066666666668
+      },
+      "m2": {
+        "typing_speed": 351.5215706666669,
+        "key_press_duration": 19.66492799999989,
+        "key_press_interval": 4618.972968000002,
+        "typing_rhythm_variation": 115.48082466666659,
+        "mouse_speed": 632.5913706666662,
+        "mouse_distance": 91487710.43799797,
+        "click_frequency": 0.008782686666666668,
+        "session_duration": 2803.7450446666667
+      },
+      "cosine": -0.919312443063036,
+      "sine": -2.619836194571428
+    },
+    "sample": {
+      "typing_speed": 232.624,
+      "key_press_duration": 83.335,
+      "key_press_interval": 211.391,
+      "typing_rhythm_variation": 43.039,
+      "mouse_speed": 189.049,
+      "mouse_distance": 8765.315,
+      "click_frequency": 0.0822,
+      "session_duration": 133.086
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.666666666666666
+    }
+  },
+  {
+    "user_id": "U0001690",
+    "session_id": "S00003522",
+    "profile": {
+      "count": 8,
+      "mean": {
+        "typing_speed": 113.099625,
+        "key_press_duration": 106.065625,
+        "key_press_interval": 302.451125,
+        "typing_rhythm_variation": 76.522875,
+        "mouse_speed": 244.04825,
+        "mouse_distance": 4746.2903750000005,
+        "click_frequency": 0.2421375,
+        "session_duration": 55.941500000000005
+      },
+      "m2": {
+        "typing_speed": 3704.6294258750004,
+        "key_press_duration": 2598.805145874999,
+        "key_press_interval": 25058.171928875006,
+        "typing_rhythm_variation": 1250.5898688750005,
+        "mouse_speed": 4807.6083814999965,
+        "mouse_distance": 67589216.66025387,
+        "click_frequency": 0.06802431875,
+        "session_duration": 7936.578804000001
+      },
+      "cosine": -4.111755938428566,
+      "sine": -3.8825355680595024
+    },
+    "sample": {
+      "typing_speed": 128.316,
+      "key_press_duration": 120.469,
+      "key_press_interval": 248.574,
+      "typing_rhythm_variation": 98.778,
+      "mouse_speed": 264.243,
+      "mouse_distance": 3228.248,
+      "click_frequency": 0.3496,
+      "session_duration": 89.294
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 2,
+      "hour": 14.7
+    }
+  },
+  {
+    "user_id": "U0008348",
+    "session_id": "S00007681",
+    "profile": {
+      "count": 6,
+      "mean": {
+        "typing_speed": 193.40233333333333,
+        "key_press_duration": 107.78800000000001,
+        "key_press_interval": 246.44916666666666,
+        "typing_rhythm_variation": 67.60933333333332,
+        "mouse_speed": 190.08333333333337,
+        "mouse_distance": 5514.696166666667,
+        "click_frequency": 0.26408333333333334,
+        "session_duration": 92.54033333333334
+      },
+      "m2": {
+        "typing_speed": 4567.767967333331,
+        "key_press_duration": 1542.4223019999995,
+        "key_press_interval": 17924.12578683334,
+        "typing_rhythm_variation": 205.2660733333334,
+        "mouse_speed": 2145.8009413333325,
+        "mouse_distance": 49667918.13896682,
+        "click_frequency": 0.03826634833333334,
+        "session_duration": 16663.949883333335
+      },
+      "cosine": -4.31872815067421,
+      "sine": -3.009299118725769
+    },
+    "sample": {
+      "typing_speed": 235.166,
+      "key_press_duration": 109.503,
+      "key_press_interval": 201.939,
+      "typing_rhythm_variation": 52.392,
+      "mouse_speed": 334.902,
+      "mouse_distance": 4121.135,
+      "click_frequency": 0.4024,
+      "session_duration": 58.925
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 2,
+      "hour": 14.733333333333333
+    }
+  },
+  {
+    "user_id": "U0006581",
+    "session_id": "S00017401",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 186.20733333333334,
+        "key_press_duration": 145.5943333333333,
+        "key_press_interval": 177.431,
+        "typing_rhythm_variation": 76.62166666666666,
+        "mouse_speed": 422.665,
+        "mouse_distance": 4314.514999999999,
+        "click_frequency": 0.22376666666666667,
+        "session_duration": 48.81033333333333
+      },
+      "m2": {
+        "typing_speed": 313.98481266666647,
+        "key_press_duration": 1399.3553846666664,
+        "key_press_interval": 1083.8172260000003,
+        "typing_rhythm_variation": 871.518872666667,
+        "mouse_speed": 3164.951345999996,
+        "mouse_distance": 1952890.4991679983,
+        "click_frequency": 0.011736806666666669,
+        "session_duration": 1007.4131806666664
+      },
+      "cosine": -1.3515476539145177,
+      "sine": -2.5634878439114983
+    },
+    "sample": {
+      "typing_speed": 220.623,
+      "key_press_duration": 125.939,
+      "key_press_interval": 119.075,
+      "typing_rhythm_variation": 95.667,
+      "mouse_speed": 325.72,
+      "mouse_distance": 10203.032,
+      "click_frequency": 0.3852,
+      "session_duration": 59.374
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 14.783333333333333
+    }
+  },
+  {
+    "user_id": "U0009660",
+    "session_id": "S00016741",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 206.753,
+        "key_press_duration": 75.11099999999999,
+        "key_press_interval": 198.48933333333335,
+        "typing_rhythm_variation": 85.781,
+        "mouse_speed": 300.93,
+        "mouse_distance": 11358.795333333335,
+        "click_frequency": 0.2663,
+        "session_duration": 107.85300000000001
+      },
+      "m2": {
+        "typing_speed": 146.83206200000035,
+        "key_press_duration": 16.42865000000005,
+        "key_press_interval": 1303.736048666668,
+        "typing_rhythm_variation": 148.44009799999992,
+        "mouse_speed": 1657.4560940000022,
+        "mouse_distance": 106198081.0604987,
+        "click_frequency": 0.022681500000000004,
+        "session_duration": 4657.363746000001
+      },
+      "cosine": -1.799542981492671,
+      "sine": -2.181435797904344
+    },
+    "sample": {
+      "typing_speed": 184.771,
+      "key_press_duration": 65.195,
+      "key_press_interval": 270.234,
+      "typing_rhythm_variation": 91.92,
+      "mouse_speed": 268.847,
+      "mouse_distance": 4392.197,
+      "click_frequency": 0.1078,
+      "session_duration": 59.183
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 14.8
+    }
+  },
+  {
+    "user_id": "U0008664",
+    "session_id": "S00013486",
+    "profile": {
+      "count": 13,
+      "mean": {
+        "typing_speed": 128.6316923076923,
+        "key_press_duration": 79.59107692307691,
+        "key_press_interval": 288.8186153846154,
+        "typing_rhythm_variation": 66.37015384615385,
+        "mouse_speed": 327.02784615384616,
+        "mouse_distance": 5960.14246153846,
+        "click_frequency": 0.21328461538461538,
+        "session_duration": 60.99415384615384
+      },
+      "m2": {
+        "typing_speed": 3256.320616769231,
+        "key_press_duration": 3029.072644923077,
+        "key_press_interval": 85069.38248907693,
+        "typing_rhythm_variation": 1268.2203016923072,
+        "mouse_speed": 61040.64806769231,
+        "mouse_distance": 671435842.659891,
+        "click_frequency": 0.1187058569230769,
+        "session_duration": 22214.365185692306
+      },
+      "cosine": -8.515048121210988,
+      "sine": -2.483629011954717
+    },
+    "sample": {
+      "typing_speed": 224.255,
+      "key_press_duration": 60.384,
+      "key_press_interval": 242.691,
+      "typing_rhythm_variation": 56.487,
+      "mouse_speed": 272.278,
+      "mouse_distance": 11064.612,
+      "click_frequency": 0.1398,
+      "session_duration": 88.008
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.8
+    }
+  },
+  {
+    "user_id": "U0006945",
+    "session_id": "S00013297",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 391.77133333333336,
+        "key_press_duration": 74.60666666666667,
+        "key_press_interval": 302.032,
+        "typing_rhythm_variation": 68.89666666666666,
+        "mouse_speed": 263.71833333333336,
+        "mouse_distance": 2991.9076666666665,
+        "click_frequency": 0.1877,
+        "session_duration": 54.88733333333333
+      },
+      "m2": {
+        "typing_speed": 2382.0715126666646,
+        "key_press_duration": 554.3736526666664,
+        "key_press_interval": 1473.747104000003,
+        "typing_rhythm_variation": 407.75581266666666,
+        "mouse_speed": 478.94844866666523,
+        "mouse_distance": 4430880.534690669,
+        "click_frequency": 0.00631008,
+        "session_duration": 3293.802588666667
+      },
+      "cosine": -2.3931829049852205,
+      "sine": 0.9973100942167348
+    },
+    "sample": {
+      "typing_speed": 307.814,
+      "key_press_duration": 47.618,
+      "key_press_interval": 326.752,
+      "typing_rhythm_variation": 74.781,
+      "mouse_speed": 297.062,
+      "mouse_distance": 2468.033,
+      "click_frequency": 0.3237,
+      "session_duration": 66.214
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.816666666666666
+    }
+  },
+  {
+    "user_id": "U0006384",
+    "session_id": "S00002121",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 206.20066666666668,
+        "key_press_duration": 77.37166666666667,
+        "key_press_interval": 232.7603333333333,
+        "typing_rhythm_variation": 67.34266666666666,
+        "mouse_speed": 242.23566666666667,
+        "mouse_distance": 3183.9446666666668,
+        "click_frequency": 0.3,
+        "session_duration": 51.288666666666664
+      },
+      "m2": {
+        "typing_speed": 1247.5275946666666,
+        "key_press_duration": 1138.0051926666672,
+        "key_press_interval": 5740.964720666668,
+        "typing_rhythm_variation": 2.856658666666661,
+        "mouse_speed": 2284.8521806666677,
+        "mouse_distance": 690254.7830646667,
+        "click_frequency": 0.024634220000000002,
+        "session_duration": 1201.3292806666666
+      },
+      "cosine": -1.0467202163073792,
+      "sine": 0.2058777660768908
+    },
+    "sample": {
+      "typing_speed": 138.529,
+      "key_press_duration": 69.573,
+      "key_press_interval": 223.922,
+      "typing_rhythm_variation": 68.01,
+      "mouse_speed": 285.441,
+      "mouse_distance": 6048.947,
+      "click_frequency": 0.2472,
+      "session_duration": 38.545
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.816666666666666
+    }
+  },
+  {
+    "user_id": "U0000090",
+    "session_id": "S00002846",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 129.24624999999997,
+        "key_press_duration": 95.48225,
+        "key_press_interval": 250.85975,
+        "typing_rhythm_variation": 49.6485,
+        "mouse_speed": 314.4285,
+        "mouse_distance": 5794.544749999999,
+        "click_frequency": 0.1808,
+        "session_duration": 57.387249999999995
+      },
+      "m2": {
+        "typing_speed": 1348.5092607499982,
+        "key_press_duration": 1340.3926287499992,
+        "key_press_interval": 30836.222914750007,
+        "typing_rhythm_variation": 506.58552500000025,
+        "mouse_speed": 2244.8590730000005,
+        "mouse_distance": 60811866.61674075,
+        "click_frequency": 0.03306846,
+        "session_duration": 2833.6840627499996
+      },
+      "cosine": -1.7518019856451366,
+      "sine": -1.364072409913302
+    },
+    "sample": {
+      "typing_speed": 219.565,
+      "key_press_duration": 135.716,
+      "key_press_interval": 237.967,
+      "typing_rhythm_variation": 59.951,
+      "mouse_speed": 314.01,
+      "mouse_distance": 3687.554,
+      "click_frequency": 0.233,
+      "session_duration": 32.307
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 14.833333333333334
+    }
+  },
+  {
+    "user_id": "U0006293",
+    "session_id": "S00004317",
+    "profile": {
+      "count": 7,
+      "mean": {
+        "typing_speed": 188.66642857142855,
+        "key_press_duration": 83.33671428571427,
+        "key_press_interval": 227.69528571428572,
+        "typing_rhythm_variation": 47.60142857142857,
+        "mouse_speed": 265.4787142857143,
+        "mouse_distance": 6241.963857142857,
+        "click_frequency": 0.25851428571428575,
+        "session_duration": 74.20185714285714
+      },
+      "m2": {
+        "typing_speed": 3905.8010057142906,
+        "key_press_duration": 3353.4429114285695,
+        "key_press_interval": 2902.9420154285713,
+        "typing_rhythm_variation": 302.8109737142859,
+        "mouse_speed": 20377.319415428567,
+        "mouse_distance": 178258731.94343284,
+        "click_frequency": 0.10642798857142857,
+        "session_duration": 6138.323258857145
+      },
+      "cosine": -5.741283422368379,
+      "sine": -3.851734406323918
+    },
+    "sample": {
+      "typing_speed": 255.242,
+      "key_press_duration": 99.061,
+      "key_press_interval": 205.56,
+      "typing_rhythm_variation": 39.434,
+      "mouse_speed": 299.481,
+      "mouse_distance": 2276.341,
+      "click_frequency": 0.1171,
+      "session_duration": 75.993
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.866666666666667
+    }
+  },
+  {
+    "user_id": "U0006843",
+    "session_id": "S00015538",
+    "profile": {
+      "count": 6,
+      "mean": {
+        "typing_speed": 149.91066666666666,
+        "key_press_duration": 69.23850000000002,
+        "key_press_interval": 260.48249999999996,
+        "typing_rhythm_variation": 51.918499999999995,
+        "mouse_speed": 293.2715,
+        "mouse_distance": 6856.530333333332,
+        "click_frequency": 0.26115,
+        "session_duration": 80.87916666666668
+      },
+      "m2": {
+        "typing_speed": 3119.192313333334,
+        "key_press_duration": 698.1041295,
+        "key_press_interval": 4999.05518149999,
+        "typing_rhythm_variation": 151.50137350000006,
+        "mouse_speed": 15200.661973499997,
+        "mouse_distance": 177268951.5887434,
+        "click_frequency": 0.050275135000000006,
+        "session_duration": 8514.805960833333
+      },
+      "cosine": -2.8281059784211564,
+      "sine": -1.4324709795811978
+    },
+    "sample": {
+      "typing_speed": 157.084,
+      "key_press_duration": 63.604,
+      "key_press_interval": 165.456,
+      "typing_rhythm_variation": 57.737,
+      "mouse_speed": 289.829,
+      "mouse_distance": 6469.617,
+      "click_frequency": 0.2405,
+      "session_duration": 43.021
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 14.983333333333333
+    }
+  },
+  {
+    "user_id": "U0001167",
+    "session_id": "S00001576",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 158.79133333333334,
+        "key_press_duration": 81.27199999999999,
+        "key_press_interval": 324.68266666666665,
+        "typing_rhythm_variation": 49.903666666666666,
+        "mouse_speed": 178.24866666666665,
+        "mouse_distance": 3217.123,
+        "click_frequency": 0.22303333333333333,
+        "session_duration": 58.16433333333333
+      },
+      "m2": {
+        "typing_speed": 303.6174286666665,
+        "key_press_duration": 402.38280599999973,
+        "key_press_interval": 10782.301184666665,
+        "typing_rhythm_variation": 39.95657266666663,
+        "mouse_speed": 336.71764466666707,
+        "mouse_distance": 710168.5155979998,
+        "click_frequency": 0.010776506666666668,
+        "session_duration": 39.00557266666665
+      },
+      "cosine": -2.762696134758228,
+      "sine": -0.9216826077894257
+    },
+    "sample": {
+      "typing_speed": 266.172,
+      "key_press_duration": 77.922,
+      "key_press_interval": 323.044,
+      "typing_rhythm_variation": 39.228,
+      "mouse_speed": 219.842,
+      "mouse_distance": 10307.386,
+      "click_frequency": 0.2818,
+      "session_duration": 131.293
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 14.983333333333333
+    }
+  },
+  {
+    "user_id": "U0000051",
+    "session_id": "S00010635",
+    "profile": {
+      "count": 15,
+      "mean": {
+        "typing_speed": 254.70506666666668,
+        "key_press_duration": 91.38099999999999,
+        "key_press_interval": 292.97780000000006,
+        "typing_rhythm_variation": 64.92506666666667,
+        "mouse_speed": 163.9398666666667,
+        "mouse_distance": 4621.5400666666665,
+        "click_frequency": 0.25566,
+        "session_duration": 86.03406666666666
+      },
+      "m2": {
+        "typing_speed": 39277.353952933336,
+        "key_press_duration": 2395.981062,
+        "key_press_interval": 39661.034510400015,
+        "typing_rhythm_variation": 2845.704092933332,
+        "mouse_speed": 9643.644561733334,
+        "mouse_distance": 168556417.1978229,
+        "click_frequency": 0.086308476,
+        "session_duration": 46341.81909893334
+      },
+      "cosine": -1.7978066718571255,
+      "sine": -8.25234265593987
+    },
+    "sample": {
+      "typing_speed": 208.011,
+      "key_press_duration": 73.935,
+      "key_press_interval": 299.141,
+      "typing_rhythm_variation": 50.733,
+      "mouse_speed": 179.717,
+      "mouse_distance": 4490.874,
+      "click_frequency": 0.3258,
+      "session_duration": 70.33
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.016666666666667
+    }
+  },
+  {
+    "user_id": "U0001946",
+    "session_id": "S00004530",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 128.60266666666666,
+        "key_press_duration": 97.01466666666667,
+        "key_press_interval": 201.12933333333334,
+        "typing_rhythm_variation": 45.641666666666666,
+        "mouse_speed": 258.498,
+        "mouse_distance": 10724.791333333333,
+        "click_frequency": 0.1271,
+        "session_duration": 94.10666666666665
+      },
+      "m2": {
+        "typing_speed": 664.1767386666678,
+        "key_press_duration": 294.339460666667,
+        "key_press_interval": 298.150818666667,
+        "typing_rhythm_variation": 28.56616466666669,
+        "mouse_speed": 1579.6659920000009,
+        "mouse_distance": 221778298.07904863,
+        "click_frequency": 0.013111979999999999,
+        "session_duration": 7951.674344666664
+      },
+      "cosine": -1.3884718823189237,
+      "sine": -1.770406714502114
+    },
+    "sample": {
+      "typing_speed": 182.786,
+      "key_press_duration": 104.536,
+      "key_press_interval": 183.804,
+      "typing_rhythm_variation": 51.651,
+      "mouse_speed": 272.506,
+      "mouse_distance": 1144.132,
+      "click_frequency": 0.3082,
+      "session_duration": 39.611
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.016666666666667
+    }
+  },
+  {
+    "user_id": "U0006570",
+    "session_id": "S00005330",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 165.5388,
+        "key_press_duration": 84.3272,
+        "key_press_interval": 293.6232,
+        "typing_rhythm_variation": 83.38159999999999,
+        "mouse_speed": 250.5774,
+        "mouse_distance": 5458.1602,
+        "click_frequency": 0.18236,
+        "session_duration": 58.5602
+      },
+      "m2": {
+        "typing_speed": 1729.336578799999,
+        "key_press_duration": 4399.0287548,
+        "key_press_interval": 10974.347418799995,
+        "typing_rhythm_variation": 524.2267572000002,
+        "mouse_speed": 10558.415551200002,
+        "mouse_distance": 54162210.25445481,
+        "click_frequency": 0.08272773200000001,
+        "session_duration": 1863.1092187999998
+      },
+      "cosine": -2.2460992561338613,
+      "sine": -3.4976462904003167
+    },
+    "sample": {
+      "typing_speed": 193.376,
+      "key_press_duration": 87.745,
+      "key_press_interval": 311.695,
+      "typing_rhythm_variation": 99.911,
+      "mouse_speed": 232.168,
+      "mouse_distance": 2395.628,
+      "click_frequency": 0.2794,
+      "session_duration": 85.151
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.033333333333333
+    }
+  },
+  {
+    "user_id": "U0002051",
+    "session_id": "S00012465",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 197.6116,
+        "key_press_duration": 57.0344,
+        "key_press_interval": 200.3064,
+        "typing_rhythm_variation": 50.5724,
+        "mouse_speed": 240.321,
+        "mouse_distance": 8065.291600000001,
+        "click_frequency": 0.26644,
+        "session_duration": 81.52480000000001
+      },
+      "m2": {
+        "typing_speed": 6889.720361200001,
+        "key_press_duration": 519.6118372,
+        "key_press_interval": 11861.086313200001,
+        "typing_rhythm_variation": 78.35339920000006,
+        "mouse_speed": 5659.995745999999,
+        "mouse_distance": 383901547.3699672,
+        "click_frequency": 0.052177552,
+        "session_duration": 17588.365902800004
+      },
+      "cosine": -3.2676473342471217,
+      "sine": -1.1814291748904724
+    },
+    "sample": {
+      "typing_speed": 202.227,
+      "key_press_duration": 53.205,
+      "key_press_interval": 166.602,
+      "typing_rhythm_variation": 62.332,
+      "mouse_speed": 170.127,
+      "mouse_distance": 1585.223,
+      "click_frequency": 0.1823,
+      "session_duration": 55.839
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 15.033333333333333
+    }
+  },
+  {
+    "user_id": "U0002222",
+    "session_id": "S00000447",
+    "profile": {
+      "count": 55,
+      "mean": {
+        "typing_speed": 191.6486363636364,
+        "key_press_duration": 61.568290909090926,
+        "key_press_interval": 302.0354909090909,
+        "typing_rhythm_variation": 64.13852727272727,
+        "mouse_speed": 194.95967272727273,
+        "mouse_distance": 4733.769163636365,
+        "click_frequency": 0.22697454545454548,
+        "session_duration": 78.00167272727273
+      },
+      "m2": {
+        "typing_speed": 51427.22056672727,
+        "key_press_duration": 5648.783935345457,
+        "key_press_interval": 217906.2901137455,
+        "typing_rhythm_variation": 5890.563883709092,
+        "mouse_speed": 60650.6988401091,
+        "mouse_distance": 656928314.9773334,
+        "click_frequency": 0.8486125443636361,
+        "session_duration": 114715.46193010906
+      },
+      "cosine": -36.86811092040134,
+      "sine": -20.42594420956546
+    },
+    "sample": {
+      "typing_speed": 185.239,
+      "key_press_duration": 57.512,
+      "key_press_interval": 343.593,
+      "typing_rhythm_variation": 80.743,
+      "mouse_speed": 212.776,
+      "mouse_distance": 3537.993,
+      "click_frequency": 0.3005,
+      "session_duration": 37.641
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.066666666666666
+    }
+  },
+  {
+    "user_id": "U0004445",
+    "session_id": "S00003060",
+    "profile": {
+      "count": 9,
+      "mean": {
+        "typing_speed": 132.82144444444444,
+        "key_press_duration": 92.638,
+        "key_press_interval": 244.18766666666667,
+        "typing_rhythm_variation": 45.23344444444445,
+        "mouse_speed": 209.49566666666666,
+        "mouse_distance": 4351.987666666666,
+        "click_frequency": 0.21094444444444443,
+        "session_duration": 65.70222222222223
+      },
+      "m2": {
+        "typing_speed": 2385.1888082222213,
+        "key_press_duration": 1601.8408360000003,
+        "key_press_interval": 17621.68906,
+        "typing_rhythm_variation": 725.2881242222222,
+        "mouse_speed": 8823.508705999997,
+        "mouse_distance": 388805549.10688597,
+        "click_frequency": 0.11653094222222224,
+        "session_duration": 49685.01735555558
+      },
+      "cosine": 3.357751971271065,
+      "sine": 3.3390140720198507
+    },
+    "sample": {
+      "typing_speed": 105.616,
+      "key_press_duration": 84.006,
+      "key_press_interval": 187.756,
+      "typing_rhythm_variation": 68.859,
+      "mouse_speed": 379.244,
+      "mouse_distance": 2295.219,
+      "click_frequency": 0.1641,
+      "session_duration": 24.665
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 15.116666666666667
+    }
+  },
+  {
+    "user_id": "U0001377",
+    "session_id": "S00006933",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 161.2158,
+        "key_press_duration": 71.7698,
+        "key_press_interval": 171.3474,
+        "typing_rhythm_variation": 73.6212,
+        "mouse_speed": 292.22400000000005,
+        "mouse_distance": 3938.7046,
+        "click_frequency": 0.13391999999999998,
+        "session_duration": 54.541599999999995
+      },
+      "m2": {
+        "typing_speed": 1028.3569928,
+        "key_press_duration": 839.0620908000001,
+        "key_press_interval": 2468.6168251999998,
+        "typing_rhythm_variation": 784.5584667999999,
+        "mouse_speed": 2758.926510000002,
+        "mouse_distance": 9014010.088245198,
+        "click_frequency": 0.009862587999999999,
+        "session_duration": 1735.3677452000004
+      },
+      "cosine": 2.3280195208980214,
+      "sine": 4.076489198372822
+    },
+    "sample": {
+      "typing_speed": 152.155,
+      "key_press_duration": 74.877,
+      "key_press_interval": 176.741,
+      "typing_rhythm_variation": 64.251,
+      "mouse_speed": 222.743,
+      "mouse_distance": 2411.066,
+      "click_frequency": 0.0451,
+      "session_duration": 36.821
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.2
+    }
+  },
+  {
+    "user_id": "U0000051",
+    "session_id": "S00005941",
+    "profile": {
+      "count": 15,
+      "mean": {
+        "typing_speed": 254.70506666666668,
+        "key_press_duration": 91.38099999999999,
+        "key_press_interval": 292.97780000000006,
+        "typing_rhythm_variation": 64.92506666666667,
+        "mouse_speed": 163.9398666666667,
+        "mouse_distance": 4621.5400666666665,
+        "click_frequency": 0.25566,
+        "session_duration": 86.03406666666666
+      },
+      "m2": {
+        "typing_speed": 39277.353952933336,
+        "key_press_duration": 2395.981062,
+        "key_press_interval": 39661.034510400015,
+        "typing_rhythm_variation": 2845.704092933332,
+        "mouse_speed": 9643.644561733334,
+        "mouse_distance": 168556417.1978229,
+        "click_frequency": 0.086308476,
+        "session_duration": 46341.81909893334
+      },
+      "cosine": -1.7978066718571255,
+      "sine": -8.25234265593987
+    },
+    "sample": {
+      "typing_speed": 198.451,
+      "key_press_duration": 107.91,
+      "key_press_interval": 304.653,
+      "typing_rhythm_variation": 91.341,
+      "mouse_speed": 179.148,
+      "mouse_distance": 4580.361,
+      "click_frequency": 0.3564,
+      "session_duration": 81.3
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.233333333333333
+    }
+  },
+  {
+    "user_id": "U0001350",
+    "session_id": "S00008741",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 321.848,
+        "key_press_duration": 73.33433333333333,
+        "key_press_interval": 252.662,
+        "typing_rhythm_variation": 106.047,
+        "mouse_speed": 183.41166666666666,
+        "mouse_distance": 2677.081,
+        "click_frequency": 0.27713333333333334,
+        "session_duration": 117.30933333333334
+      },
+      "m2": {
+        "typing_speed": 2195.2175280000024,
+        "key_press_duration": 59.57512066666659,
+        "key_press_interval": 932.8140859999997,
+        "typing_rhythm_variation": 952.0440500000004,
+        "mouse_speed": 559.9712126666668,
+        "mouse_distance": 7116033.320557999,
+        "click_frequency": 0.032335046666666666,
+        "session_duration": 22360.74418866667
+      },
+      "cosine": -1.984942740756999,
+      "sine": -2.0689577586618246
+    },
+    "sample": {
+      "typing_speed": 280.161,
+      "key_press_duration": 69.173,
+      "key_press_interval": 200.047,
+      "typing_rhythm_variation": 91.553,
+      "mouse_speed": 157.348,
+      "mouse_distance": 1970.17,
+      "click_frequency": 0.2857,
+      "session_duration": 147.696
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 15.333333333333334
+    }
+  },
+  {
+    "user_id": "U0005551",
+    "session_id": "S00010256",
+    "profile": {
+      "count": 7,
+      "mean": {
+        "typing_speed": 246.75814285714284,
+        "key_press_duration": 65.92742857142856,
+        "key_press_interval": 148.08257142857144,
+        "typing_rhythm_variation": 48.78114285714286,
+        "mouse_speed": 349.1275714285714,
+        "mouse_distance": 9123.760571428571,
+        "click_frequency": 0.2943857142857143,
+        "session_duration": 72.88
+      },
+      "m2": {
+        "typing_speed": 26368.830660857133,
+        "key_press_duration": 592.9054537142858,
+        "key_press_interval": 3531.574869714286,
+        "typing_rhythm_variation": 190.71253685714285,
+        "mouse_speed": 16568.182483714292,
+        "mouse_distance": 213648262.07349572,
+        "click_frequency": 0.04562104857142857,
+        "session_duration": 6324.29416
+      },
+      "cosine": 0.011302526992483582,
+      "sine": -4.974843059546099
+    },
+    "sample": {
+      "typing_speed": 244.117,
+      "key_press_duration": 77.968,
+      "key_press_interval": 229.449,
+      "typing_rhythm_variation": 54.185,
+      "mouse_speed": 256.839,
+      "mouse_distance": 1407.294,
+      "click_frequency": 0.2726,
+      "session_duration": 29.276
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 15.35
+    }
+  },
+  {
+    "user_id": "U0006606",
+    "session_id": "S00002469",
+    "profile": {
+      "count": 8,
+      "mean": {
+        "typing_speed": 203.04625,
+        "key_press_duration": 78.23287499999999,
+        "key_press_interval": 235.61962499999998,
+        "typing_rhythm_variation": 73.71525,
+        "mouse_speed": 195.639125,
+        "mouse_distance": 4024.2712500000002,
+        "click_frequency": 0.1984,
+        "session_duration": 90.92025000000001
+      },
+      "m2": {
+        "typing_speed": 9237.752193500002,
+        "key_press_duration": 1929.2152228749997,
+        "key_press_interval": 25794.789505874993,
+        "typing_rhythm_variation": 587.5114715000001,
+        "mouse_speed": 2592.4529728750017,
+        "mouse_distance": 54648980.24248151,
+        "click_frequency": 0.08963793999999997,
+        "session_duration": 29539.5521815
+      },
+      "cosine": -3.3301889166040866,
+      "sine": -6.144614599198901
+    },
+    "sample": {
+      "typing_speed": 200.131,
+      "key_press_duration": 141.395,
+      "key_press_interval": 249.23,
+      "typing_rhythm_variation": 111.708,
+      "mouse_speed": 272.758,
+      "mouse_distance": 5027.198,
+      "click_frequency": 0.3614,
+      "session_duration": 56.596
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 1,
+      "failed_attempts": 0,
+      "hour": 15.4
+    }
+  },
+  {
+    "user_id": "U0009787",
+    "session_id": "S00000193",
+    "profile": {
+      "count": 25,
+      "mean": {
+        "typing_speed": 178.64924,
+        "key_press_duration": 87.53708000000002,
+        "key_press_interval": 348.84884,
+        "typing_rhythm_variation": 61.6638,
+        "mouse_speed": 162.31928000000005,
+        "mouse_distance": 3118.6067599999997,
+        "click_frequency": 0.235588,
+        "session_duration": 66.26016000000001
+      },
+      "m2": {
+        "typing_speed": 37558.89729656001,
+        "key_press_duration": 9059.594255840002,
+        "key_press_interval": 95095.50700535996,
+        "typing_rhythm_variation": 3456.9746059999998,
+        "mouse_speed": 24656.497471040002,
+        "mouse_distance": 118176711.66538657,
+        "click_frequency": 0.23341546639999988,
+        "session_duration": 24617.60956136
+      },
+      "cosine": -8.658774500984666,
+      "sine": -17.70513471451809
+    },
+    "sample": {
+      "typing_speed": 106.109,
+      "key_press_duration": 111.426,
+      "key_press_interval": 530.613,
+      "typing_rhythm_variation": 75.846,
+      "mouse_speed": 162.455,
+      "mouse_distance": 593.463,
+      "click_frequency": 0.3975,
+      "session_duration": 50.766
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.433333333333334
+    }
+  },
+  {
+    "user_id": "U0000164",
+    "session_id": "S00000755",
+    "profile": {
+      "count": 4,
+      "mean": {
+        "typing_speed": 191.75475,
+        "key_press_duration": 73.90925,
+        "key_press_interval": 332.17775,
+        "typing_rhythm_variation": 60.486000000000004,
+        "mouse_speed": 191.243,
+        "mouse_distance": 2346.418,
+        "click_frequency": 0.2581,
+        "session_duration": 47.6345
+      },
+      "m2": {
+        "typing_speed": 2443.1050447499997,
+        "key_press_duration": 272.8303527499999,
+        "key_press_interval": 62021.435950750005,
+        "typing_rhythm_variation": 554.7466320000002,
+        "mouse_speed": 1909.9953680000017,
+        "mouse_distance": 11607318.700879997,
+        "click_frequency": 0.07533235999999999,
+        "session_duration": 2357.6551649999997
+      },
+      "cosine": -1.5195633070454313,
+      "sine": -3.6053441742086507
+    },
+    "sample": {
+      "typing_speed": 372.819,
+      "key_press_duration": 84.752,
+      "key_press_interval": 402.937,
+      "typing_rhythm_variation": 76.221,
+      "mouse_speed": 234.002,
+      "mouse_distance": 6288.697,
+      "click_frequency": 0.107,
+      "session_duration": 82.102
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.433333333333334
+    }
+  },
+  {
+    "user_id": "U0008590",
+    "session_id": "S00012525",
+    "profile": {
+      "count": 3,
+      "mean": {
+        "typing_speed": 165.77166666666665,
+        "key_press_duration": 63.23666666666667,
+        "key_press_interval": 464.8693333333334,
+        "typing_rhythm_variation": 53.833666666666666,
+        "mouse_speed": 162.55200000000002,
+        "mouse_distance": 2561.5603333333333,
+        "click_frequency": 0.33376666666666666,
+        "session_duration": 66.02433333333333
+      },
+      "m2": {
+        "typing_speed": 1639.4191126666644,
+        "key_press_duration": 198.30257266666666,
+        "key_press_interval": 34502.58886866669,
+        "typing_rhythm_variation": 137.18832866666673,
+        "mouse_speed": 101.81558599999957,
+        "mouse_distance": 17919950.543554667,
+        "click_frequency": 0.008748486666666668,
+        "session_duration": 983.9637606666661
+      },
+      "cosine": -2.8565632322541044,
+      "sine": -0.11714255738640211
+    },
+    "sample": {
+      "typing_speed": 157.182,
+      "key_press_duration": 80.315,
+      "key_press_interval": 490.509,
+      "typing_rhythm_variation": 43.696,
+      "mouse_speed": 218.774,
+      "mouse_distance": 3640.164,
+      "click_frequency": 0.2825,
+      "session_duration": 62.936
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.533333333333333
+    }
+  },
+  {
+    "user_id": "U0004427",
+    "session_id": "S00009602",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 171.00560000000002,
+        "key_press_duration": 80.5278,
+        "key_press_interval": 377.6276,
+        "typing_rhythm_variation": 59.8868,
+        "mouse_speed": 229.1358,
+        "mouse_distance": 5015.357,
+        "click_frequency": 0.23782,
+        "session_duration": 80.22840000000001
+      },
+      "m2": {
+        "typing_speed": 2605.581623199999,
+        "key_press_duration": 562.8934908000006,
+        "key_press_interval": 20214.9667552,
+        "typing_rhythm_variation": 423.1459307999999,
+        "mouse_speed": 5921.046306799999,
+        "mouse_distance": 46928400.83457,
+        "click_frequency": 0.07755014800000001,
+        "session_duration": 6057.430249200002
+      },
+      "cosine": 2.7665429236207917,
+      "sine": 4.047081457036087
+    },
+    "sample": {
+      "typing_speed": 208.106,
+      "key_press_duration": 76.305,
+      "key_press_interval": 345.658,
+      "typing_rhythm_variation": 83.692,
+      "mouse_speed": 175.117,
+      "mouse_distance": 3517.907,
+      "click_frequency": 0.2912,
+      "session_duration": 45.154
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 1,
+      "hour": 15.566666666666666
+    }
+  },
+  {
+    "user_id": "U0001285",
+    "session_id": "S00007150",
+    "profile": {
+      "count": 12,
+      "mean": {
+        "typing_speed": 166.44525000000002,
+        "key_press_duration": 100.836,
+        "key_press_interval": 245.6304166666667,
+        "typing_rhythm_variation": 40.26616666666666,
+        "mouse_speed": 486.59116666666665,
+        "mouse_distance": 10430.089416666666,
+        "click_frequency": 0.21406666666666668,
+        "session_duration": 83.16316666666667
+      },
+      "m2": {
+        "typing_speed": 6946.57498225,
+        "key_press_duration": 2295.813843999999,
+        "key_press_interval": 25379.399056916653,
+        "typing_rhythm_variation": 327.98522766666673,
+        "mouse_speed": 88961.01004366667,
+        "mouse_distance": 939438990.037437,
+        "click_frequency": 0.15506040666666665,
+        "session_duration": 50631.59554166666
+      },
+      "cosine": 9.008977481985376,
+      "sine": 0.08613069166503068
+    },
+    "sample": {
+      "typing_speed": 143.682,
+      "key_press_duration": 106.286,
+      "key_press_interval": 273.589,
+      "typing_rhythm_variation": 38.88,
+      "mouse_speed": 382.777,
+      "mouse_distance": 22987.661,
+      "click_frequency": 0.3083,
+      "session_duration": 148.888
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.6
+    }
+  },
+  {
+    "user_id": "U0002763",
+    "session_id": "S00008431",
+    "profile": {
+      "count": 18,
+      "mean": {
+        "typing_speed": 137.55038888888888,
+        "key_press_duration": 90.58505555555556,
+        "key_press_interval": 235.81805555555556,
+        "typing_rhythm_variation": 36.600111111111104,
+        "mouse_speed": 216.21555555555557,
+        "mouse_distance": 6446.641444444444,
+        "click_frequency": 0.16793333333333332,
+        "session_duration": 83.2823888888889
+      },
+      "m2": {
+        "typing_speed": 11369.177038277772,
+        "key_press_duration": 3932.8235969444436,
+        "key_press_interval": 17753.771048944436,
+        "typing_rhythm_variation": 999.332627777778,
+        "mouse_speed": 25499.900104444452,
+        "mouse_distance": 764452371.0368526,
+        "click_frequency": 0.16216228,
+        "session_duration": 64047.86149227777
+      },
+      "cosine": -7.849946021739797,
+      "sine": -11.644887216246218
+    },
+    "sample": {
+      "typing_speed": 88.388,
+      "key_press_duration": 81.935,
+      "key_press_interval": 267.014,
+      "typing_rhythm_variation": 35.916,
+      "mouse_speed": 281.205,
+      "mouse_distance": 18011.466,
+      "click_frequency": 0.1806,
+      "session_duration": 120.397
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.633333333333333
+    }
+  },
+  {
+    "user_id": "U0001713",
+    "session_id": "S00002794",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 194.287,
+        "key_press_duration": 63.0896,
+        "key_press_interval": 330.67699999999996,
+        "typing_rhythm_variation": 89.9132,
+        "mouse_speed": 203.2822,
+        "mouse_distance": 4833.2588,
+        "click_frequency": 0.22526000000000002,
+        "session_duration": 73.1086
+      },
+      "m2": {
+        "typing_speed": 5810.07937,
+        "key_press_duration": 565.4444812000002,
+        "key_press_interval": 8575.499554000002,
+        "typing_rhythm_variation": 1350.5965548,
+        "mouse_speed": 3441.3335588000027,
+        "mouse_distance": 56853354.20010079,
+        "click_frequency": 0.077790832,
+        "session_duration": 7814.2623112
+      },
+      "cosine": -2.0455430856608117,
+      "sine": 2.6427258713498953
+    },
+    "sample": {
+      "typing_speed": 139.482,
+      "key_press_duration": 59.729,
+      "key_press_interval": 510.442,
+      "typing_rhythm_variation": 118.789,
+      "mouse_speed": 169.305,
+      "mouse_distance": 7594.581,
+      "click_frequency": 0.3168,
+      "session_duration": 116.849
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.716666666666667
+    }
+  },
+  {
+    "user_id": "U0001690",
+    "session_id": "S00011870",
+    "profile": {
+      "count": 8,
+      "mean": {
+        "typing_speed": 113.099625,
+        "key_press_duration": 106.065625,
+        "key_press_interval": 302.451125,
+        "typing_rhythm_variation": 76.522875,
+        "mouse_speed": 244.04825,
+        "mouse_distance": 4746.2903750000005,
+        "click_frequency": 0.2421375,
+        "session_duration": 55.941500000000005
+      },
+      "m2": {
+        "typing_speed": 3704.6294258750004,
+        "key_press_duration": 2598.805145874999,
+        "key_press_interval": 25058.171928875006,
+        "typing_rhythm_variation": 1250.5898688750005,
+        "mouse_speed": 4807.6083814999965,
+        "mouse_distance": 67589216.66025387,
+        "click_frequency": 0.06802431875,
+        "session_duration": 7936.578804000001
+      },
+      "cosine": -4.111755938428566,
+      "sine": -3.8825355680595024
+    },
+    "sample": {
+      "typing_speed": 155.709,
+      "key_press_duration": 91.285,
+      "key_press_interval": 286.883,
+      "typing_rhythm_variation": 39.974,
+      "mouse_speed": 172.836,
+      "mouse_distance": 1531.836,
+      "click_frequency": 0.2698,
+      "session_duration": 36.933
+    },
+    "context": {
+      "device_change": 1,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.766666666666667
+    }
+  },
+  {
+    "user_id": "U0006157",
+    "session_id": "S00008136",
+    "profile": {
+      "count": 5,
+      "mean": {
+        "typing_speed": 163.4548,
+        "key_press_duration": 74.25840000000001,
+        "key_press_interval": 222.768,
+        "typing_rhythm_variation": 42.1572,
+        "mouse_speed": 379.6572,
+        "mouse_distance": 6225.127200000001,
+        "click_frequency": 0.21509999999999999,
+        "session_duration": 58.969800000000006
+      },
+      "m2": {
+        "typing_speed": 3422.6759668000013,
+        "key_press_duration": 859.3502672000004,
+        "key_press_interval": 2856.496255999999,
+        "typing_rhythm_variation": 472.7504627999999,
+        "mouse_speed": 2839.712226799999,
+        "mouse_distance": 165029263.7415228,
+        "click_frequency": 0.061469979999999994,
+        "session_duration": 8309.434392800002
+      },
+      "cosine": -3.9520544535587065,
+      "sine": -2.4283000200109264
+    },
+    "sample": {
+      "typing_speed": 178.157,
+      "key_press_duration": 83.769,
+      "key_press_interval": 255.713,
+      "typing_rhythm_variation": 47.319,
+      "mouse_speed": 281.034,
+      "mouse_distance": 9653.267,
+      "click_frequency": 0.2088,
+      "session_duration": 83.752
+    },
+    "context": {
+      "device_change": 0,
+      "location_change": 0,
+      "failed_attempts": 0,
+      "hour": 15.85
+    }
+  }
+]

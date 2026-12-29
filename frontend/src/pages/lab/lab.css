@@ -1,0 +1,83 @@
+.labtabs {
+  display: flex;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+  gap: 4px 14px;
+  margin: 0 0 24px;
+}
+.labtabs button {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 10px 0;
+  border-bottom: 2px solid transparent;
+}
+.labtabs button[aria-current] {
+  border-color: var(--ink);
+  color: var(--ink);
+  font-weight: 600;
+}
+.datalab .row {
+  margin-bottom: 18px;
+}
+.datalab .filters {
+  margin-top: 14px;
+}
+.datalab .filters input {
+  max-width: 100%;
+  width: min(240px, 100%);
+}
+.datalab .filters input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+}
+.datalab .stat small {
+  text-transform: capitalize;
+}
+.datalab .statgrid {
+  margin-top: 18px;
+}
+.labcharts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.labcharts .panel {
+  margin: 0;
+}
+.graphcanvas {
+  height: 370px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  margin: 16px 0;
+}
+.jobstate {
+  padding: 12px 16px;
+  font-size: 13px;
+  border-left: 2px solid var(--muted);
+  background: var(--soft);
+}
+.jobstate progress {
+  display: block;
+  accent-color: var(--ink);
+  height: 6px;
+  width: 100%;
+  margin-top: 8px;
+}
+.datalab h3 {
+  overflow-wrap: anywhere;
+}
+.datalab .panel .tablescroll {
+  margin: 16px 0 0;
+}
+.datalab button:disabled {
+  cursor: default;
+}
+@media (max-width: 760px) {
+  .labcharts {
+    grid-template-columns: 1fr;
+  }
+  .graphcanvas {
+    height: 300px;
+  }
+}

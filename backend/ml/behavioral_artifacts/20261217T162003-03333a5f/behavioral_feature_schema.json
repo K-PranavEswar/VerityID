@@ -1,0 +1,14 @@
+[
+  "typing_speed_deviation",
+  "key_press_duration_deviation",
+  "key_press_interval_deviation",
+  "typing_rhythm_variation_deviation",
+  "mouse_speed_deviation",
+  "mouse_distance_deviation",
+  "click_frequency_deviation",
+  "session_duration_deviation",
+  "device_change",
+  "login_time_deviation",
+  "location_change",
+  "failed_attempts"
+]

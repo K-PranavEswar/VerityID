@@ -1,0 +1,10 @@
+{
+  "accounts": 10000,
+  "genuine": 9000,
+  "fraudulent": 1000,
+  "nodes": 56669,
+  "edges": 51887,
+  "sessions": 20000,
+  "normal": 18000,
+  "suspicious": 2000
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.4622617705890111,
+    "validation_loss": 0.367650883436203,
+    "validation_f1": 0.7114093959731543,
+    "validation_pr_auc": 0.7509382795836216
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.3751743995121547,
+    "validation_loss": 0.36312083530426026,
+    "validation_f1": 0.5920398009950248,
+    "validation_pr_auc": 0.7688528665936216
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.36246896171569826,
+    "validation_loss": 0.34464888389905296,
+    "validation_f1": 0.6927710843373494,
+    "validation_pr_auc": 0.7799028119359739
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.3575083714893886,
+    "validation_loss": 0.33829187989234927,
+    "validation_f1": 0.7125,
+    "validation_pr_auc": 0.7864547765888955
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.3504224530969347,
+    "validation_loss": 0.33518103178342185,
+    "validation_f1": 0.7255520504731862,
+    "validation_pr_auc": 0.7923658550054095
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.3505090796947479,
+    "validation_loss": 0.34783859364191694,
+    "validation_f1": 0.670487106017192,
+    "validation_pr_auc": 0.791974012008391
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.3478046356950487,
+    "validation_loss": 0.3323990099430084,
+    "validation_f1": 0.7301587301587301,
+    "validation_pr_auc": 0.7958911002945728
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.34417250003133504,
+    "validation_loss": 0.33352700940767926,
+    "validation_f1": 0.71875,
+    "validation_pr_auc": 0.7954958340271504
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.3456608429295676,
+    "validation_loss": 0.3363049956162771,
+    "validation_f1": 0.6904761904761905,
+    "validation_pr_auc": 0.7981748445750566
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.34024903542654855,
+    "validation_loss": 0.32783702603975934,
+    "validation_f1": 0.7255520504731862,
+    "validation_pr_auc": 0.8010787151043988
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.3393447985308511,
+    "validation_loss": 0.33639896885553994,
+    "validation_f1": 0.71875,
+    "validation_pr_auc": 0.798865331905224
+  }
+]

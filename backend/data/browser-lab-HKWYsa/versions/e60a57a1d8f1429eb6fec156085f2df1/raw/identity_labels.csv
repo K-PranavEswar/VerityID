@@ -1,0 +1,181 @@
+user_id,fraud_label,scenario,group_id
+U0000163,0,Independent,none
+U0000057,0,Family device,none
+U0000008,1,Identity conflict,R000000
+U0000055,0,Family device,none
+U0000136,0,Independent,none
+U0000026,0,Independent,none
+U0000067,1,Identity conflict,R000000
+U0000179,0,Campus network,none
+U0000152,0,Independent,none
+U0000038,0,Independent,none
+U0000090,0,Family device,none
+U0000052,0,Phone change,none
+U0000069,0,Independent,none
+U0000178,0,Independent,none
+U0000021,1,Identity conflict,R000000
+U0000149,0,Campus network,none
+U0000053,0,Family device,none
+U0000124,0,Independent,none
+U0000039,0,Campus network,none
+U0000051,0,Family device,none
+U0000080,0,Family device,none
+U0000133,0,Family device,none
+U0000010,0,Independent,none
+U0000025,0,Independent,none
+U0000047,0,Independent,none
+U0000093,0,Family device,none
+U0000148,0,Device change,none
+U0000081,0,Independent,none
+U0000034,0,Campus network,none
+U0000004,0,Independent,none
+U0000121,0,Campus network,none
+U0000158,0,Independent,none
+U0000173,0,Independent,none
+U0000071,0,Independent,none
+U0000009,0,Family device,none
+U0000134,0,Campus network,none
+U0000089,0,Campus network,none
+U0000087,0,Family device,none
+U0000177,0,Family device,none
+U0000172,0,Phone change,none
+U0000116,0,Device change,none
+U0000076,0,Independent,none
+U0000160,0,Independent,none
+U0000082,0,Family device,none
+U0000033,0,Campus network,none
+U0000005,0,Independent,none
+U0000120,0,Independent,none
+U0000151,0,Independent,none
+U0000003,1,Shared device,R000001
+U0000091,0,Campus network,none
+U0000083,0,Independent,none
+U0000029,1,Shared device,R000001
+U0000175,0,Independent,none
+U0000129,0,Campus network,none
+U0000086,1,Shared device,R000001
+U0000013,1,Shared device,R000001
+U0000095,0,Independent,none
+U0000099,0,Independent,none
+U0000156,1,Shared device,R000001
+U0000001,1,Shared device,R000001
+U0000180,0,Independent,none
+U0000118,0,Independent,none
+U0000028,0,Independent,none
+U0000101,0,Family device,none
+U0000063,0,Family device,none
+U0000161,0,Family device,none
+U0000068,0,Device change,none
+U0000040,0,Independent,none
+U0000105,1,Repeated phone,R000002
+U0000150,0,Independent,none
+U0000170,0,Independent,none
+U0000014,0,Family device,none
+U0000144,0,Independent,none
+U0000085,0,Independent,none
+U0000006,0,Independent,none
+U0000104,1,Repeated phone,R000002
+U0000049,0,Campus network,none
+U0000159,0,Campus network,none
+U0000174,0,Device change,none
+U0000139,1,Repeated phone,R000002
+U0000126,0,Family device,none
+U0000132,0,Independent,none
+U0000115,0,Family device,none
+U0000102,0,Campus network,none
+U0000155,0,Campus network,none
+U0000127,0,Independent,none
+U0000084,0,Independent,none
+U0000046,0,Campus network,none
+U0000108,0,Independent,none
+U0000019,0,Campus network,none
+U0000122,0,Device change,none
+U0000079,0,Campus network,none
+U0000171,0,Independent,none
+U0000073,0,Independent,none
+U0000176,0,Independent,none
+U0000092,0,Independent,none
+U0000074,0,Independent,none
+U0000107,0,Independent,none
+U0000022,0,Independent,none
+U0000109,0,Independent,none
+U0000094,0,Family device,none
+U0000128,0,Campus network,none
+U0000088,0,Independent,none
+U0000060,0,Independent,none
+U0000066,0,Family device,none
+U0000112,0,Campus network,none
+U0000100,0,Independent,none
+U0000072,0,Independent,none
+U0000146,0,Independent,none
+U0000135,0,Independent,none
+U0000027,0,Campus network,none
+U0000113,0,Campus network,none
+U0000162,0,Independent,none
+U0000097,0,Campus network,none
+U0000169,0,Independent,none
+U0000075,0,Family device,none
+U0000119,0,Independent,none
+U0000011,0,Independent,none
+U0000125,0,Independent,none
+U0000131,0,Independent,none
+U0000030,0,Independent,none
+U0000064,0,Family device,none
+U0000096,0,Independent,none
+U0000056,0,Independent,none
+U0000117,0,Independent,none
+U0000002,0,Independent,none
+U0000043,0,Independent,none
+U0000123,0,Independent,none
+U0000018,0,Independent,none
+U0000166,0,Device change,none
+U0000054,0,Family device,none
+U0000077,0,Device change,none
+U0000145,0,Independent,none
+U0000041,0,Independent,none
+U0000070,0,Independent,none
+U0000153,0,Independent,none
+U0000130,0,Independent,none
+U0000165,0,Campus network,none
+U0000106,0,Campus network,none
+U0000143,1,Inconsistent details,R000003
+U0000012,0,Campus network,none
+U0000044,0,Independent,none
+U0000157,1,Inconsistent details,R000003
+U0000062,0,Independent,none
+U0000058,1,Inconsistent details,R000003
+U0000147,0,Independent,none
+U0000024,0,Family device,none
+U0000154,0,Campus network,none
+U0000016,0,Independent,none
+U0000061,0,Family device,none
+U0000110,0,Family device,none
+U0000138,0,Campus network,none
+U0000032,0,Independent,none
+U0000017,0,Family device,none
+U0000045,0,Independent,none
+U0000168,0,Independent,none
+U0000035,1,Registration burst,R000004
+U0000031,0,Phone change,none
+U0000059,0,Device change,none
+U0000036,0,Phone change,none
+U0000078,0,Independent,none
+U0000050,0,Independent,none
+U0000007,0,Campus network,none
+U0000103,0,Independent,none
+U0000140,0,Campus network,none
+U0000167,0,Independent,none
+U0000042,0,Independent,none
+U0000111,1,Registration burst,R000004
+U0000023,0,Independent,none
+U0000020,0,Device change,none
+U0000164,0,Phone change,none
+U0000065,0,Device change,none
+U0000048,0,Independent,none
+U0000114,0,Independent,none
+U0000141,0,Campus network,none
+U0000015,1,Registration burst,R000004
+U0000142,0,Campus network,none
+U0000037,0,Campus network,none
+U0000098,0,Family device,none
+U0000137,0,Independent,none

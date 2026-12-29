@@ -1,0 +1,23 @@
+{
+  "model_version": "20261216T134332-4d78d002",
+  "dataset_version": "4fb4674563b84b54b7a35b7beeca7204",
+  "trained_at": "2026-12-16T13:46:02.097630+00:00",
+  "dataset_size": 10000,
+  "test_accounts": 1500,
+  "epochs_completed": 25,
+  "reload_verified": true,
+  "synthetic": true,
+  "torch_version": "2.15.0+cpu",
+  "dataset_hashes": {
+    "identity": "68a53e3f4f3f42bab648bed72e9c3833dc14bd05789ef7ef70b6aae348b26c21",
+    "identity_labels": "77842c0165524be98bbb7a3f52d20046def199d3836cea97b2684b1262c3d7d2",
+    "behavioral": "861e565f162d564965780ad28ec605a283e1422bcc776b4bb3b2ff4a8b2b4da4",
+    "behavioral_labels": "bbcbcb40bd4c5e1f250bf1ca9378e5fe21ec674eb36e49174ac219cebffa12c0",
+    "identity_features": "c347140af61fff657f5e729fea62b17cdaa510b974b05b61e255ded6c5553cdb",
+    "behavioral_features": "515ef23aa2dc45860a26e4c3c7319b9322431a43da7fdd372e789110fcf2963f",
+    "nodes": "fd0173de54c668b9249406bbb4e69d125f67d95029a49a399a8fd10f511e7ae7",
+    "edges": "45d3d4c29e46a207b1edf7f6bfaccb68a4c8d90c73f8011e34c8a9f7986620f1",
+    "splits": "85f05045bfe61ee2fde54737da257493d9ed0aefbea4141db58ee80f0f5a6dde"
+  },
+  "method": "Disjoint split cohorts, causal per-registration ego graphs, latest bounded neighbors per attribute"
+}

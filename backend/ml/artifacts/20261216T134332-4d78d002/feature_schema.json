@@ -1,0 +1,16 @@
+{
+  "user": [
+    "device_accounts",
+    "token_accounts",
+    "phone_accounts",
+    "ip_accounts",
+    "identity_conflicts",
+    "registrations_last_hour",
+    "connected_devices",
+    "registration_day"
+  ],
+  "attribute": [
+    "log1p_observed_degree",
+    "present"
+  ]
+}

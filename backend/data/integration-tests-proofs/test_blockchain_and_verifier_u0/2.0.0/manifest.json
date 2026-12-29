@@ -1,0 +1,94 @@
+{
+  "version": "2.0.0",
+  "schema": 2,
+  "curve": "bn128",
+  "development_only": true,
+  "circuits": {
+    "credential_ownership": {
+      "files": {
+        "circuit.r1cs": {
+          "sha256": "3701367022484d3e76f67c51d1f6f2265d53c4c8cb5301658266ffd94253cd5b",
+          "bytes": 723052
+        },
+        "circuit.wasm": {
+          "sha256": "711f57fadd5fb943505b21719e12218856cdb86ecac0e41647c034fe3b21ec0e",
+          "bytes": 2703943
+        },
+        "circuit_final.zkey": {
+          "sha256": "68f0476e12dc2ed376a09d789f44c8419795e5181dd281d7e43d7f91ac7967c9",
+          "bytes": 1350712
+        },
+        "verification_key.json": {
+          "sha256": "4ef09eee62d6747ea9902869179e25fd1b75c186c306bd7ff7a066811143635c",
+          "bytes": 3841
+        }
+      },
+      "public_signals": [
+        "bindingTag",
+        "commitment",
+        "nonce",
+        "applicationContext",
+        "sessionContext",
+        "schema"
+      ]
+    },
+    "age_verification": {
+      "files": {
+        "circuit.r1cs": {
+          "sha256": "ebd2dd452f03b3cf7c9b0a03da9d3f63e2438c334ba7b930db7df39faf639db7",
+          "bytes": 735808
+        },
+        "circuit.wasm": {
+          "sha256": "9cf27bbfd7543ab3acfd7644cc324f9566d91bb74f08d91d42c4326cc1a63bcf",
+          "bytes": 2704574
+        },
+        "circuit_final.zkey": {
+          "sha256": "69e7bbf75e810b821416a51dcd57d7e4f1a119eb2adcea7ce3b1eb8049f384a1",
+          "bytes": 1384952
+        },
+        "verification_key.json": {
+          "sha256": "3046655bbb24b2286d2926b5a31676d36b24483cdbbcdd63b467c78f00d66522",
+          "bytes": 4026
+        }
+      },
+      "public_signals": [
+        "bindingTag",
+        "commitment",
+        "nonce",
+        "applicationContext",
+        "sessionContext",
+        "schema",
+        "cutoff"
+      ]
+    },
+    "credential_binding": {
+      "files": {
+        "circuit.r1cs": {
+          "sha256": "3589a3d5c03c14c07ab27c3ac06860781a5cbd86da68d6bbd41e20571e4ead17",
+          "bytes": 876128
+        },
+        "circuit.wasm": {
+          "sha256": "de1cadbb5f9e969e8c5325403abe8048c95f35ec93a7a7dbf09f291b10e1fedb",
+          "bytes": 3120616
+        },
+        "circuit_final.zkey": {
+          "sha256": "2c276a044512d5b19b7544b4e3ca41ff3a337398d054f6f00bab4d2b2896963d",
+          "bytes": 1559936
+        },
+        "verification_key.json": {
+          "sha256": "5ee778a9576ff35ec93d0a9c152f46539081bda59c4f4f086a331692a1780070",
+          "bytes": 4026
+        }
+      },
+      "public_signals": [
+        "bindingTag",
+        "commitment",
+        "nonce",
+        "applicationContext",
+        "sessionContext",
+        "schema",
+        "attributeBinding"
+      ]
+    }
+  }
+}
